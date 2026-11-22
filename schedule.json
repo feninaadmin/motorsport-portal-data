@@ -537,7 +537,23 @@
    }
   }
  },
- "i18n": {},
+ "i18n": {
+  "ワシントンD.C.": {
+   "en": "Washington, D.C.",
+   "it": "Washington D.C.",
+   "es": "Washington D. C."
+  },
+  "ワシントンD.C.市街地": {
+   "en": "Streets of Washington, D.C.",
+   "it": "Circuito cittadino di Washington D.C.",
+   "es": "Circuito urbano de Washington D. C."
+  },
+  "全18戦（シーズン終了）": {
+   "en": "18 races (season finished)",
+   "it": "18 gare (stagione conclusa)",
+   "es": "18 carreras (temporada finalizada)"
+  }
+ },
  "seasons": [
   {
    "series": "F1",
@@ -7945,7 +7961,7 @@
   {
    "series": "IndyCar",
    "seasonLabel": "2026シーズン",
-   "summary": "全17戦（シーズン終了）",
+   "summary": "全18戦（シーズン終了）",
    "note": "時刻はFOXの放送開始時刻（インディ500は決勝スタート）です。",
    "rounds": [
     {
@@ -8133,6 +8149,19 @@
     },
     {
      "label": "Rd.15",
+     "name": "ワシントンD.C.",
+     "circuit": "ワシントンD.C.市街地",
+     "start": "2026-08-23",
+     "end": "2026-08-23",
+     "sessions": [
+      {
+       "name": "決勝（放送開始）",
+       "start": "2026-08-23T17:00Z"
+      }
+     ]
+    },
+    {
+     "label": "Rd.16",
      "name": "ミルウォーキー（レース1）",
      "circuit": "ミルウォーキー・マイル（オーバル）",
      "start": "2026-08-29",
@@ -8145,7 +8174,7 @@
      ]
     },
     {
-     "label": "Rd.16",
+     "label": "Rd.17",
      "name": "ミルウォーキー（レース2）",
      "circuit": "ミルウォーキー・マイル（オーバル）",
      "start": "2026-08-30",
@@ -8158,7 +8187,7 @@
      ]
     },
     {
-     "label": "Rd.17",
+     "label": "Rd.18",
      "name": "ラグナ・セカ",
      "circuit": "ウェザーテック・レースウェイ・ラグナ・セカ",
      "start": "2026-09-06",
