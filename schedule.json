@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-11-17",
+ "updated": "2026-11-23",
  "links": {
   "privacyPolicy": "https://studio.fenina.net/motorsport-privacy",
   "contact": "https://studio.fenina.net/motorsport-support",
@@ -552,6 +552,11 @@
    "en": "18 races (season finished)",
    "it": "18 gare (stagione conclusa)",
    "es": "18 carreras (temporada finalizada)"
+  },
+  "中東情勢により2026年12月から延期": {
+   "en": "Postponed from December 2026 due to the situation in the Middle East",
+   "it": "Rinviato da dicembre 2026 a causa della situazione in Medio Oriente",
+   "es": "Aplazado desde diciembre de 2026 por la situación en Oriente Medio"
   }
  },
  "seasons": [
@@ -1702,33 +1707,30 @@
      "sessions": [
       {
        "name": "フリー走行",
-       "start": "2026-11-27T09:00Z",
-       "class": "F2",
-       "est": true
-      },
-      {
-       "name": "予選",
-       "start": "2026-11-27T13:00Z",
-       "class": "F2",
-       "est": true
+       "start": "2026-11-27T11:00Z",
+       "class": "F2"
       },
       {
        "name": "フリー走行1",
        "start": "2026-11-27T13:30Z"
       },
       {
+       "name": "予選",
+       "start": "2026-11-27T15:00Z",
+       "class": "F2"
+      },
+      {
        "name": "フリー走行2",
        "start": "2026-11-27T17:00Z"
       },
       {
-       "name": "スプリント",
-       "start": "2026-11-28T10:00Z",
-       "class": "F2",
-       "est": true
-      },
-      {
        "name": "フリー走行3",
        "start": "2026-11-28T14:30Z"
+      },
+      {
+       "name": "スプリント",
+       "start": "2026-11-28T16:15Z",
+       "class": "F2"
       },
       {
        "name": "予選",
@@ -1736,9 +1738,8 @@
       },
       {
        "name": "決勝",
-       "start": "2026-11-29T09:00Z",
-       "class": "F2",
-       "est": true
+       "start": "2026-11-29T12:00Z",
+       "class": "F2"
       },
       {
        "name": "決勝",
@@ -1755,9 +1756,8 @@
      "sessions": [
       {
        "name": "フリー走行",
-       "start": "2026-12-04T07:55Z",
-       "class": "F2",
-       "est": true
+       "start": "2026-12-04T07:05Z",
+       "class": "F2"
       },
       {
        "name": "フリー走行1",
@@ -1765,23 +1765,21 @@
       },
       {
        "name": "予選",
-       "start": "2026-12-04T11:55Z",
-       "class": "F2",
-       "est": true
+       "start": "2026-12-04T11:00Z",
+       "class": "F2"
       },
       {
        "name": "フリー走行2",
        "start": "2026-12-04T13:00Z"
       },
       {
-       "name": "スプリント",
-       "start": "2026-12-05T06:35Z",
-       "class": "F2",
-       "est": true
-      },
-      {
        "name": "フリー走行3",
        "start": "2026-12-05T10:30Z"
+      },
+      {
+       "name": "スプリント",
+       "start": "2026-12-05T12:15Z",
+       "class": "F2"
       },
       {
        "name": "予選",
@@ -1789,9 +1787,8 @@
       },
       {
        "name": "決勝",
-       "start": "2026-12-06T06:40Z",
-       "class": "F2",
-       "est": true
+       "start": "2026-12-06T09:15Z",
+       "class": "F2"
       },
       {
        "name": "決勝",
@@ -7430,11 +7427,86 @@
    "note": "セッション時刻は未発表のため、日付のみ表示しています。",
    "rounds": [
     {
-     "label": "Rd.1-2",
+     "label": "Rd.1",
+     "name": "メキシコシティE-Prix",
+     "circuit": "エルマノス・ロドリゲス",
+     "start": "2027-01-16",
+     "end": "2027-01-16",
+     "sessions": [
+      {
+       "name": "予選",
+       "start": "2027-01-16T16:40Z",
+       "est": true
+      },
+      {
+       "name": "決勝",
+       "start": "2027-01-16T21:05Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.2",
+     "name": "オースティンE-Prix",
+     "circuit": "サーキット・オブ・ジ・アメリカズ",
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-02-06",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.3",
+     "name": "マイアミE-Prix",
+     "circuit": "マイアミ・インターナショナル・オートドローム",
+     "start": "2027-02-20",
+     "end": "2027-02-20",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-02-20",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.4",
+     "name": "サンパウロE-Prix",
+     "circuit": "アニェンビ・サンボドローモ",
+     "start": "2027-03-13",
+     "end": "2027-03-13",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-03-13",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.5",
+     "name": "三亜E-Prix",
+     "circuit": "海棠湾サーキット",
+     "start": "2027-04-03",
+     "end": "2027-04-03",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-04-17",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.6-7",
      "name": "ジッダE-Prix",
      "circuit": "ジッダ・コーニッシュ・サーキット",
-     "start": "2026-12-18",
-     "end": "2026-12-19",
+     "start": "2027-04-16",
+     "end": "2027-04-17",
      "sessions": [
       {
        "name": "フリー走行1",
@@ -7471,85 +7543,30 @@
        "start": "2026-12-19T17:00Z",
        "est": true
       }
-     ]
-    },
-    {
-     "label": "Rd.3",
-     "name": "メキシコシティE-Prix",
-     "circuit": "エルマノス・ロドリゲス",
-     "start": "2027-01-16",
-     "end": "2027-01-16",
-     "sessions": [
-      {
-       "name": "予選",
-       "start": "2027-01-16T16:40Z",
-       "est": true
-      },
-      {
-       "name": "決勝",
-       "start": "2027-01-16T21:05Z",
-       "est": true
-      }
-     ]
-    },
-    {
-     "label": "Rd.4",
-     "name": "オースティンE-Prix",
-     "circuit": "サーキット・オブ・ジ・アメリカズ",
-     "start": "2027-02-06",
-     "end": "2027-02-06",
-     "sessions": [
-      {
-       "name": "決勝",
-       "start": "2027-02-06",
-       "time": false
-      }
-     ]
-    },
-    {
-     "label": "Rd.5",
-     "name": "マイアミE-Prix",
-     "circuit": "マイアミ・インターナショナル・オートドローム",
-     "start": "2027-02-20",
-     "end": "2027-02-20",
-     "sessions": [
-      {
-       "name": "決勝",
-       "start": "2027-02-20",
-       "time": false
-      }
-     ]
-    },
-    {
-     "label": "Rd.6",
-     "name": "サンパウロE-Prix",
-     "circuit": "アニェンビ・サンボドローモ",
-     "start": "2027-03-13",
-     "end": "2027-03-13",
-     "sessions": [
-      {
-       "name": "決勝",
-       "start": "2027-03-13",
-       "time": false
-      }
-     ]
-    },
-    {
-     "label": "Rd.7",
-     "name": "三亜E-Prix",
-     "circuit": "海棠湾サーキット",
-     "start": "2027-04-17",
-     "end": "2027-04-17",
-     "sessions": [
-      {
-       "name": "決勝",
-       "start": "2027-04-17",
-       "time": false
-      }
-     ]
+     ],
+     "note": "中東情勢により2026年12月から延期"
     },
     {
      "label": "Rd.8-9",
+     "name": "モナコE-Prix",
+     "circuit": "モナコ市街地コース",
+     "start": "2027-05-01",
+     "end": "2027-05-02",
+     "sessions": [
+      {
+       "name": "決勝（1戦目）",
+       "start": "2027-05-15",
+       "time": false
+      },
+      {
+       "name": "決勝（2戦目）",
+       "start": "2027-05-16",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.10-11",
      "name": "ベルリンE-Prix",
      "circuit": "テンペルホーフ空港",
      "start": "2027-05-08",
@@ -7563,25 +7580,6 @@
       {
        "name": "決勝（2戦目）",
        "start": "2027-05-09",
-       "time": false
-      }
-     ]
-    },
-    {
-     "label": "Rd.10-11",
-     "name": "モナコE-Prix",
-     "circuit": "モナコ市街地コース",
-     "start": "2027-05-15",
-     "end": "2027-05-16",
-     "sessions": [
-      {
-       "name": "決勝（1戦目）",
-       "start": "2027-05-15",
-       "time": false
-      },
-      {
-       "name": "決勝（2戦目）",
-       "start": "2027-05-16",
        "time": false
       }
      ]
