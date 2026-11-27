@@ -562,6 +562,611 @@
    "en": "8 races (season finished)",
    "it": "8 gare (stagione conclusa)",
    "es": "8 carreras (temporada finalizada)"
+  },
+  "ラリー・モンテカルロ": {
+   "en": "Rallye Monte-Carlo",
+   "it": "Rallye Monte-Carlo",
+   "es": "Rally de Montecarlo"
+  },
+  "モナコ": {
+   "en": "Monaco",
+   "it": "Monaco",
+   "es": "Monaco"
+  },
+  "ラリー・スウェーデン": {
+   "en": "Rally Sweden",
+   "it": "Rally di Svezia",
+   "es": "Rally de Suecia"
+  },
+  "ウメオ": {
+   "en": "Umeå",
+   "it": "Umeå",
+   "es": "Umeå"
+  },
+  "サファリ・ラリー・ケニア": {
+   "en": "Safari Rally Kenya",
+   "it": "Safari Rally Kenya",
+   "es": "Rally Safari de Kenia"
+  },
+  "ナイバシャ": {
+   "en": "Naivasha",
+   "it": "Naivasha",
+   "es": "Naivasha"
+  },
+  "クロアチア・ラリー": {
+   "en": "Croatia Rally",
+   "it": "Rally di Croazia",
+   "es": "Rally de Croacia"
+  },
+  "ザグレブ": {
+   "en": "Zagreb",
+   "it": "Zagreb",
+   "es": "Zagreb"
+  },
+  "ラリー・イスラス・カナリアス": {
+   "en": "Rally Islas Canarias",
+   "it": "Rally delle Canarie",
+   "es": "Rally Islas Canarias"
+  },
+  "グラン・カナリア島": {
+   "en": "Gran Canaria",
+   "it": "Gran Canaria",
+   "es": "Gran Canaria"
+  },
+  "ラリージャパン": {
+   "en": "Rally Japan",
+   "it": "Rally del Giappone",
+   "es": "Rally de Japón"
+  },
+  "愛知・岐阜": {
+   "en": "Aichi and Gifu",
+   "it": "Aichi e Gifu",
+   "es": "Aichi y Gifu"
+  },
+  "アクロポリス・ラリー・ギリシャ": {
+   "en": "Acropolis Rally Greece",
+   "it": "Rally Acropoli",
+   "es": "Rally Acrópolis de Grecia"
+  },
+  "ギリシャ": {
+   "en": "Greece",
+   "it": "Greece",
+   "es": "Greece"
+  },
+  "ラリー・ディタリア": {
+   "en": "Rally d'Italia",
+   "it": "Rally d'Italia",
+   "es": "Rally de Italia"
+  },
+  "ローマ": {
+   "en": "Rome",
+   "it": "Rome",
+   "es": "Rome"
+  },
+  "ラリー・エストニア": {
+   "en": "Rally Estonia",
+   "it": "Rally di Estonia",
+   "es": "Rally de Estonia"
+  },
+  "タルトゥ": {
+   "en": "Tartu",
+   "it": "Tartu",
+   "es": "Tartu"
+  },
+  "ラリー・フィンランド": {
+   "en": "Rally Finland",
+   "it": "Rally di Finlandia",
+   "es": "Rally de Finlandia"
+  },
+  "ユヴァスキュラ": {
+   "en": "Jyväskylä",
+   "it": "Jyväskylä",
+   "es": "Jyväskylä"
+  },
+  "ラリーUS": {
+   "en": "Rally US",
+   "it": "Rally degli Stati Uniti",
+   "es": "Rally de Estados Unidos"
+  },
+  "テネシー州・ケンタッキー州": {
+   "en": "Tennessee and Kentucky",
+   "it": "Tennessee e Kentucky",
+   "es": "Tennessee y Kentucky"
+  },
+  "ラリー・スコットランド": {
+   "en": "Rally Scotland",
+   "it": "Rally di Scozia",
+   "es": "Rally de Escocia"
+  },
+  "スコットランド": {
+   "en": "Scotland",
+   "it": "Scotland",
+   "es": "Scotland"
+  },
+  "ラリー・デル・パラグアイ": {
+   "en": "Rally del Paraguay",
+   "it": "Rally del Paraguay",
+   "es": "Rally del Paraguay"
+  },
+  "エンカルナシオン": {
+   "en": "Encarnación",
+   "it": "Encarnación",
+   "es": "Encarnación"
+  },
+  "ラリー・チリ・ビオビオ": {
+   "en": "Rally Chile Biobío",
+   "it": "Rally del Cile",
+   "es": "Rally de Chile Biobío"
+  },
+  "コンセプシオン": {
+   "en": "Concepción",
+   "it": "Concepción",
+   "es": "Concepción"
+  },
+  "ラリー・サウジアラビア": {
+   "en": "Rally Saudi Arabia",
+   "it": "Rally dell'Arabia Saudita",
+   "es": "Rally de Arabia Saudí"
+  },
+  "ジッダ": {
+   "en": "Jeddah",
+   "it": "Jeddah",
+   "es": "Jeddah"
+  },
+  "全15戦": {
+   "en": "15 rounds",
+   "it": "15 round",
+   "es": "15 rondas"
+  },
+  "各日の開始時刻は予想です。公式発表後に更新します。": {
+   "en": "Daily start times are estimates and will be updated once announced.",
+   "it": "Gli orari di inizio di ogni giornata sono stimati e verranno aggiornati dopo l'annuncio ufficiale.",
+   "es": "Las horas de inicio de cada día son estimadas y se actualizarán cuando se anuncien."
+  },
+  "シェイクダウン": {
+   "en": "Shakedown",
+   "it": "Shakedown",
+   "es": "Shakedown"
+  },
+  "1日目": {
+   "en": "Day 1",
+   "it": "Giorno 1",
+   "es": "Día 1"
+  },
+  "2日目": {
+   "en": "Day 2",
+   "it": "Giorno 2",
+   "es": "Día 2"
+  },
+  "最終日": {
+   "en": "Final day",
+   "it": "Ultimo giorno",
+   "es": "Último día"
+  },
+  "パワーステージ": {
+   "en": "Power Stage",
+   "it": "Power Stage",
+   "es": "Power Stage"
+  },
+  "ダカール・ラリー": {
+   "en": "Dakar Rally",
+   "it": "Rally Dakar",
+   "es": "Rally Dakar"
+  },
+  "第49回": {
+   "en": "49th edition",
+   "it": "49ª edizione",
+   "es": "49.ª edición"
+  },
+  "ポルトガル〜モロッコ": {
+   "en": "Portugal to Morocco",
+   "it": "Dal Portogallo al Marocco",
+   "es": "De Portugal a Marruecos"
+  },
+  "1月11日は移動日（ポルトガル→モロッコ）、1月17日はアガディールで休息日です。": {
+   "en": "January 11 is a transfer day (Portugal to Morocco) and January 17 is a rest day in Agadir.",
+   "it": "L'11 gennaio è una giornata di trasferimento (dal Portogallo al Marocco) e il 17 gennaio è il giorno di riposo ad Agadir.",
+   "es": "El 11 de enero es día de traslado (de Portugal a Marruecos) y el 17 de enero es día de descanso en Agadir."
+  },
+  "プロローグ＋12ステージ": {
+   "en": "Prologue + 12 stages",
+   "it": "Prologo + 12 tappe",
+   "es": "Prólogo + 12 etapas"
+  },
+  "各ステージの開始時刻は予想です。公式発表後に更新します。": {
+   "en": "Stage start times are estimates and will be updated once announced.",
+   "it": "Gli orari di partenza delle tappe sono stimati e verranno aggiornati dopo l'annuncio ufficiale.",
+   "es": "Las horas de salida de las etapas son estimadas y se actualizarán cuando se anuncien."
+  },
+  "プロローグ": {
+   "en": "Prologue",
+   "it": "Prologo",
+   "es": "Prólogo"
+  },
+  "ステージ1": {
+   "en": "Stage 1",
+   "it": "Tappa 1",
+   "es": "Etapa 1"
+  },
+  "ステージ2": {
+   "en": "Stage 2",
+   "it": "Tappa 2",
+   "es": "Etapa 2"
+  },
+  "ステージ3": {
+   "en": "Stage 3",
+   "it": "Tappa 3",
+   "es": "Etapa 3"
+  },
+  "ステージ4": {
+   "en": "Stage 4",
+   "it": "Tappa 4",
+   "es": "Etapa 4"
+  },
+  "ステージ5": {
+   "en": "Stage 5",
+   "it": "Tappa 5",
+   "es": "Etapa 5"
+  },
+  "ステージ6": {
+   "en": "Stage 6",
+   "it": "Tappa 6",
+   "es": "Etapa 6"
+  },
+  "ステージ7": {
+   "en": "Stage 7",
+   "it": "Tappa 7",
+   "es": "Etapa 7"
+  },
+  "ステージ8": {
+   "en": "Stage 8",
+   "it": "Tappa 8",
+   "es": "Etapa 8"
+  },
+  "ステージ9": {
+   "en": "Stage 9",
+   "it": "Tappa 9",
+   "es": "Etapa 9"
+  },
+  "ステージ10": {
+   "en": "Stage 10",
+   "it": "Tappa 10",
+   "es": "Etapa 10"
+  },
+  "ステージ11": {
+   "en": "Stage 11",
+   "it": "Tappa 11",
+   "es": "Etapa 11"
+  },
+  "ステージ12": {
+   "en": "Stage 12",
+   "it": "Tappa 12",
+   "es": "Etapa 12"
+  },
+  "デイトナ・インターナショナル・スピードウェイ": {
+   "en": "Daytona International Speedway",
+   "it": "Daytona International Speedway",
+   "es": "Daytona International Speedway"
+  },
+  "エコーパーク・スピードウェイ": {
+   "en": "EchoPark Speedway (Atlanta)",
+   "it": "EchoPark Speedway (Atlanta)",
+   "es": "EchoPark Speedway (Atlanta)"
+  },
+  "ラスベガス・モーター・スピードウェイ": {
+   "en": "Las Vegas Motor Speedway",
+   "it": "Las Vegas Motor Speedway",
+   "es": "Las Vegas Motor Speedway"
+  },
+  "ダーリントン・レースウェイ": {
+   "en": "Darlington Raceway",
+   "it": "Darlington Raceway",
+   "es": "Darlington Raceway"
+  },
+  "ブリストル・モーター・スピードウェイ": {
+   "en": "Bristol Motor Speedway",
+   "it": "Bristol Motor Speedway",
+   "es": "Bristol Motor Speedway"
+  },
+  "マーティンズビル・スピードウェイ": {
+   "en": "Martinsville Speedway",
+   "it": "Martinsville Speedway",
+   "es": "Martinsville Speedway"
+  },
+  "タラデガ・スーパースピードウェイ": {
+   "en": "Talladega Superspeedway",
+   "it": "Talladega Superspeedway",
+   "es": "Talladega Superspeedway"
+  },
+  "テキサス・モーター・スピードウェイ": {
+   "en": "Texas Motor Speedway",
+   "it": "Texas Motor Speedway",
+   "es": "Texas Motor Speedway"
+  },
+  "カンザス・スピードウェイ": {
+   "en": "Kansas Speedway",
+   "it": "Kansas Speedway",
+   "es": "Kansas Speedway"
+  },
+  "ドーバー・モーター・スピードウェイ": {
+   "en": "Dover Motor Speedway",
+   "it": "Dover Motor Speedway",
+   "es": "Dover Motor Speedway"
+  },
+  "ノース・ウィルクスボロ・スピードウェイ": {
+   "en": "North Wilkesboro Speedway",
+   "it": "North Wilkesboro Speedway",
+   "es": "North Wilkesboro Speedway"
+  },
+  "シャーロット・モーター・スピードウェイ": {
+   "en": "Charlotte Motor Speedway",
+   "it": "Charlotte Motor Speedway",
+   "es": "Charlotte Motor Speedway"
+  },
+  "ポコノ・レースウェイ": {
+   "en": "Pocono Raceway",
+   "it": "Pocono Raceway",
+   "es": "Pocono Raceway"
+  },
+  "ミシガン・インターナショナル・スピードウェイ": {
+   "en": "Michigan International Speedway",
+   "it": "Michigan International Speedway",
+   "es": "Michigan International Speedway"
+  },
+  "シカゴランド・スピードウェイ": {
+   "en": "Chicagoland Speedway",
+   "it": "Chicagoland Speedway",
+   "es": "Chicagoland Speedway"
+  },
+  "アイオワ・スピードウェイ": {
+   "en": "Iowa Speedway",
+   "it": "Iowa Speedway",
+   "es": "Iowa Speedway"
+  },
+  "ソノマ・レースウェイ": {
+   "en": "Sonoma Raceway",
+   "it": "Sonoma Raceway",
+   "es": "Sonoma Raceway"
+  },
+  "コロナド海軍基地": {
+   "en": "Naval Base Coronado",
+   "it": "Naval Base Coronado",
+   "es": "Naval Base Coronado"
+  },
+  "ワールド・ワイド・テクノロジー・レースウェイ": {
+   "en": "World Wide Technology Raceway",
+   "it": "World Wide Technology Raceway",
+   "es": "World Wide Technology Raceway"
+  },
+  "リッチモンド・レースウェイ": {
+   "en": "Richmond Raceway",
+   "it": "Richmond Raceway",
+   "es": "Richmond Raceway"
+  },
+  "ワトキンス・グレン・インターナショナル": {
+   "en": "Watkins Glen International",
+   "it": "Watkins Glen International",
+   "es": "Watkins Glen International"
+  },
+  "ニューハンプシャー・モーター・スピードウェイ": {
+   "en": "New Hampshire Motor Speedway",
+   "it": "New Hampshire Motor Speedway",
+   "es": "New Hampshire Motor Speedway"
+  },
+  "シャーロット・モーター・スピードウェイ（ローバル）": {
+   "en": "Charlotte Motor Speedway (Roval)",
+   "it": "Charlotte Motor Speedway (Roval)",
+   "es": "Charlotte Motor Speedway (Roval)"
+  },
+  "ホームステッド・マイアミ・スピードウェイ": {
+   "en": "Homestead-Miami Speedway",
+   "it": "Homestead-Miami Speedway",
+   "es": "Homestead-Miami Speedway"
+  },
+  "ブッシュライト・クラッシュ": {
+   "en": "Busch Light Clash",
+   "it": "Busch Light Clash",
+   "es": "Busch Light Clash"
+  },
+  "デイトナ500": {
+   "en": "Daytona 500",
+   "it": "Daytona 500",
+   "es": "Daytona 500"
+  },
+  "アトランタ": {
+   "en": "Atlanta",
+   "it": "Atlanta",
+   "es": "Atlanta"
+  },
+  "オースティン": {
+   "en": "Austin",
+   "it": "Austin",
+   "es": "Austin"
+  },
+  "フェニックス": {
+   "en": "Phoenix",
+   "it": "Phoenix",
+   "es": "Phoenix"
+  },
+  "ラスベガス": {
+   "en": "Las Vegas",
+   "it": "Las Vegas",
+   "es": "Las Vegas"
+  },
+  "ダーリントン": {
+   "en": "Darlington",
+   "it": "Darlington",
+   "es": "Darlington"
+  },
+  "ブリストル": {
+   "en": "Bristol",
+   "it": "Bristol",
+   "es": "Bristol"
+  },
+  "マーティンズビル": {
+   "en": "Martinsville",
+   "it": "Martinsville",
+   "es": "Martinsville"
+  },
+  "タラデガ": {
+   "en": "Talladega",
+   "it": "Talladega",
+   "es": "Talladega"
+  },
+  "テキサス": {
+   "en": "Texas",
+   "it": "Texas",
+   "es": "Texas"
+  },
+  "カンザス": {
+   "en": "Kansas",
+   "it": "Kansas",
+   "es": "Kansas"
+  },
+  "ドーバー": {
+   "en": "Dover",
+   "it": "Dover",
+   "es": "Dover"
+  },
+  "オールスターレース": {
+   "en": "All-Star Race",
+   "it": "All-Star Race",
+   "es": "All-Star Race"
+  },
+  "コカ・コーラ600": {
+   "en": "Coca-Cola 600",
+   "it": "Coca-Cola 600",
+   "es": "Coca-Cola 600"
+  },
+  "ナッシュビル": {
+   "en": "Nashville",
+   "it": "Nashville",
+   "es": "Nashville"
+  },
+  "ポコノ": {
+   "en": "Pocono",
+   "it": "Pocono",
+   "es": "Pocono"
+  },
+  "ミシガン": {
+   "en": "Michigan",
+   "it": "Michigan",
+   "es": "Michigan"
+  },
+  "シカゴランド": {
+   "en": "Chicagoland",
+   "it": "Chicagoland",
+   "es": "Chicagoland"
+  },
+  "アイオワ": {
+   "en": "Iowa",
+   "it": "Iowa",
+   "es": "Iowa"
+  },
+  "ソノマ": {
+   "en": "Sonoma",
+   "it": "Sonoma",
+   "es": "Sonoma"
+  },
+  "アトランタ（夏）": {
+   "en": "Atlanta (summer)",
+   "it": "Atlanta (estate)",
+   "es": "Atlanta (verano)"
+  },
+  "ブリックヤード400（インディアナポリス）": {
+   "en": "Brickyard 400 (Indianapolis)",
+   "it": "Brickyard 400 (Indianapolis)",
+   "es": "Brickyard 400 (Indianapolis)"
+  },
+  "サンディエゴ": {
+   "en": "San Diego",
+   "it": "San Diego",
+   "es": "San Diego"
+  },
+  "ブリストル・ナイトレース": {
+   "en": "Bristol Night Race",
+   "it": "Bristol Night Race",
+   "es": "Bristol Night Race"
+  },
+  "ゲートウェイ": {
+   "en": "Gateway",
+   "it": "Gateway",
+   "es": "Gateway"
+  },
+  "デイトナ（夏）": {
+   "en": "Daytona (summer)",
+   "it": "Daytona (estate)",
+   "es": "Daytona (verano)"
+  },
+  "サザン500（ダーリントン）": {
+   "en": "Southern 500 (Darlington)",
+   "it": "Southern 500 (Darlington)",
+   "es": "Southern 500 (Darlington)"
+  },
+  "リッチモンド": {
+   "en": "Richmond",
+   "it": "Richmond",
+   "es": "Richmond"
+  },
+  "ワトキンス・グレン": {
+   "en": "Watkins Glen",
+   "it": "Watkins Glen",
+   "es": "Watkins Glen"
+  },
+  "ニューハンプシャー": {
+   "en": "New Hampshire",
+   "it": "New Hampshire",
+   "es": "New Hampshire"
+  },
+  "カンザス（秋）": {
+   "en": "Kansas (fall)",
+   "it": "Kansas (autunno)",
+   "es": "Kansas (otoño)"
+  },
+  "ラスベガス（秋）": {
+   "en": "Las Vegas (fall)",
+   "it": "Las Vegas (autunno)",
+   "es": "Las Vegas (otoño)"
+  },
+  "シャーロット・ローバル": {
+   "en": "Charlotte Roval",
+   "it": "Charlotte Roval",
+   "es": "Charlotte Roval"
+  },
+  "フェニックス（秋）": {
+   "en": "Phoenix (fall)",
+   "it": "Phoenix (autunno)",
+   "es": "Phoenix (otoño)"
+  },
+  "タラデガ（秋）": {
+   "en": "Talladega (fall)",
+   "it": "Talladega (autunno)",
+   "es": "Talladega (otoño)"
+  },
+  "マーティンズビル（秋）": {
+   "en": "Martinsville (fall)",
+   "it": "Martinsville (autunno)",
+   "es": "Martinsville (otoño)"
+  },
+  "チャンピオンシップ（ホームステッド）": {
+   "en": "Championship (Homestead)",
+   "it": "Championship (Homestead)",
+   "es": "Championship (Homestead)"
+  },
+  "エキシビション（ポイント対象外）": {
+   "en": "Exhibition (non-points)",
+   "it": "Esibizione (non valida per i punti)",
+   "es": "Exhibición (no puntuable)"
+  },
+  "全36戦": {
+   "en": "36 races",
+   "it": "36 gare",
+   "es": "36 carreras"
+  },
+  "カップシリーズの決勝のみ表示しています。開始時刻は未発表のため、日付のみ表示しています。": {
+   "en": "Only Cup Series races are shown. Start times have not been announced, so only dates are shown.",
+   "it": "Vengono mostrate solo le gare della Cup Series. Gli orari di partenza non sono ancora stati annunciati, quindi sono indicate solo le date.",
+   "es": "Solo se muestran las carreras de la Cup Series. Las horas de salida aún no se han anunciado, por lo que solo se muestran las fechas."
   }
  },
  "seasons": [
@@ -8810,6 +9415,1149 @@
       {
        "name": "決勝レース2",
        "start": "2027-10-31",
+       "time": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "WRC",
+   "seasonLabel": "2027シーズン",
+   "summary": "全15戦",
+   "note": "各日の開始時刻は予想です。公式発表後に更新します。",
+   "rounds": [
+    {
+     "label": "Rd.1",
+     "name": "ラリー・モンテカルロ",
+     "circuit": "モナコ",
+     "start": "2027-01-21",
+     "end": "2027-01-24",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-01-21T08:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-01-22T07:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-01-23T07:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-01-24T07:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-01-24T11:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.2",
+     "name": "ラリー・スウェーデン",
+     "circuit": "ウメオ",
+     "start": "2027-02-18",
+     "end": "2027-02-21",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-02-18T08:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-02-19T07:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-02-20T07:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-02-21T07:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-02-21T11:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.3",
+     "name": "サファリ・ラリー・ケニア",
+     "circuit": "ナイバシャ",
+     "start": "2027-03-18",
+     "end": "2027-03-21",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-03-18T06:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-03-19T05:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-03-20T05:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-03-21T05:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-03-21T09:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.4",
+     "name": "クロアチア・ラリー",
+     "circuit": "ザグレブ",
+     "start": "2027-04-08",
+     "end": "2027-04-11",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-04-08T07:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-04-09T06:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-04-10T06:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-04-11T06:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-04-11T10:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.5",
+     "name": "ラリー・イスラス・カナリアス",
+     "circuit": "グラン・カナリア島",
+     "start": "2027-05-06",
+     "end": "2027-05-09",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-05-06T08:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-05-07T07:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-05-08T07:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-05-09T07:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-05-09T11:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.6",
+     "name": "ラリージャパン",
+     "circuit": "愛知・岐阜",
+     "start": "2027-06-03",
+     "end": "2027-06-06",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-06-03T00:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-06-03T23:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-06-04T23:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-06-05T23:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-06-06T03:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.7",
+     "name": "アクロポリス・ラリー・ギリシャ",
+     "circuit": "ギリシャ",
+     "start": "2027-06-24",
+     "end": "2027-06-27",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-06-24T06:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-06-25T05:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-06-26T05:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-06-27T05:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-06-27T09:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.8",
+     "name": "ラリー・ディタリア",
+     "circuit": "ローマ",
+     "start": "2027-07-08",
+     "end": "2027-07-11",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-07-08T07:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-07-09T06:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-07-10T06:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-07-11T06:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-07-11T10:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.9",
+     "name": "ラリー・エストニア",
+     "circuit": "タルトゥ",
+     "start": "2027-07-22",
+     "end": "2027-07-25",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-07-22T06:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-07-23T05:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-07-24T05:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-07-25T05:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-07-25T09:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.10",
+     "name": "ラリー・フィンランド",
+     "circuit": "ユヴァスキュラ",
+     "start": "2027-07-29",
+     "end": "2027-08-01",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-07-29T06:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-07-30T05:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-07-31T05:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-08-01T05:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-08-01T09:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.11",
+     "name": "ラリーUS",
+     "circuit": "テネシー州・ケンタッキー州",
+     "start": "2027-08-26",
+     "end": "2027-08-29",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-08-26T13:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-08-27T12:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-08-28T12:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-08-29T12:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-08-29T16:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.12",
+     "name": "ラリー・スコットランド",
+     "circuit": "スコットランド",
+     "start": "2027-09-30",
+     "end": "2027-10-03",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-09-30T08:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-10-01T07:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-10-02T07:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-10-03T07:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-10-03T11:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.13",
+     "name": "ラリー・デル・パラグアイ",
+     "circuit": "エンカルナシオン",
+     "start": "2027-10-21",
+     "end": "2027-10-24",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-10-21T12:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-10-22T11:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-10-23T11:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-10-24T11:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-10-24T15:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.14",
+     "name": "ラリー・チリ・ビオビオ",
+     "circuit": "コンセプシオン",
+     "start": "2027-11-04",
+     "end": "2027-11-07",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-11-04T12:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-11-05T11:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-11-06T11:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-11-07T11:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-11-07T15:15Z",
+       "est": true
+      }
+     ]
+    },
+    {
+     "label": "Rd.15",
+     "name": "ラリー・サウジアラビア",
+     "circuit": "ジッダ",
+     "start": "2027-11-25",
+     "end": "2027-11-28",
+     "sessions": [
+      {
+       "name": "シェイクダウン",
+       "start": "2027-11-25T06:00Z",
+       "est": true
+      },
+      {
+       "name": "1日目",
+       "start": "2027-11-26T05:00Z",
+       "est": true
+      },
+      {
+       "name": "2日目",
+       "start": "2027-11-27T05:00Z",
+       "est": true
+      },
+      {
+       "name": "最終日",
+       "start": "2027-11-28T05:00Z",
+       "est": true
+      },
+      {
+       "name": "パワーステージ",
+       "start": "2027-11-28T09:15Z",
+       "est": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "Dakar",
+   "seasonLabel": "2027シーズン",
+   "summary": "プロローグ＋12ステージ",
+   "note": "各ステージの開始時刻は予想です。公式発表後に更新します。",
+   "rounds": [
+    {
+     "label": "第49回",
+     "name": "ダカール・ラリー",
+     "circuit": "ポルトガル〜モロッコ",
+     "start": "2027-01-09",
+     "end": "2027-01-23",
+     "note": "1月11日は移動日（ポルトガル→モロッコ）、1月17日はアガディールで休息日です。",
+     "sessions": [
+      {
+       "name": "プロローグ",
+       "start": "2027-01-09T11:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ1",
+       "start": "2027-01-10T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ2",
+       "start": "2027-01-12T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ3",
+       "start": "2027-01-13T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ4",
+       "start": "2027-01-14T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ5",
+       "start": "2027-01-15T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ6",
+       "start": "2027-01-16T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ7",
+       "start": "2027-01-18T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ8",
+       "start": "2027-01-19T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ9",
+       "start": "2027-01-20T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ10",
+       "start": "2027-01-21T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ11",
+       "start": "2027-01-22T08:00Z",
+       "est": true
+      },
+      {
+       "name": "ステージ12",
+       "start": "2027-01-23T08:00Z",
+       "est": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "NASCAR",
+   "seasonLabel": "2027シーズン",
+   "summary": "全36戦",
+   "note": "カップシリーズの決勝のみ表示しています。開始時刻は未発表のため、日付のみ表示しています。",
+   "rounds": [
+    {
+     "label": "-",
+     "name": "ブッシュライト・クラッシュ",
+     "circuit": "デイトナ・インターナショナル・スピードウェイ",
+     "start": "2027-02-13",
+     "end": "2027-02-13",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-02-13",
+       "time": false
+      }
+     ],
+     "note": "エキシビション（ポイント対象外）"
+    },
+    {
+     "label": "Rd.1",
+     "name": "デイトナ500",
+     "circuit": "デイトナ・インターナショナル・スピードウェイ",
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-02-21",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.2",
+     "name": "アトランタ",
+     "circuit": "エコーパーク・スピードウェイ",
+     "start": "2027-02-28",
+     "end": "2027-02-28",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-02-28",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.3",
+     "name": "オースティン",
+     "circuit": "サーキット・オブ・ジ・アメリカズ",
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-03-07",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.4",
+     "name": "フェニックス",
+     "circuit": "フェニックス・レースウェイ（オーバル）",
+     "start": "2027-03-14",
+     "end": "2027-03-14",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-03-14",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.5",
+     "name": "ラスベガス",
+     "circuit": "ラスベガス・モーター・スピードウェイ",
+     "start": "2027-03-21",
+     "end": "2027-03-21",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-03-21",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.6",
+     "name": "ダーリントン",
+     "circuit": "ダーリントン・レースウェイ",
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-04-04",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.7",
+     "name": "ブリストル",
+     "circuit": "ブリストル・モーター・スピードウェイ",
+     "start": "2027-04-11",
+     "end": "2027-04-11",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-04-11",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.8",
+     "name": "マーティンズビル",
+     "circuit": "マーティンズビル・スピードウェイ",
+     "start": "2027-04-18",
+     "end": "2027-04-18",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-04-18",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.9",
+     "name": "タラデガ",
+     "circuit": "タラデガ・スーパースピードウェイ",
+     "start": "2027-04-25",
+     "end": "2027-04-25",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-04-25",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.10",
+     "name": "テキサス",
+     "circuit": "テキサス・モーター・スピードウェイ",
+     "start": "2027-05-02",
+     "end": "2027-05-02",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-05-02",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.11",
+     "name": "カンザス",
+     "circuit": "カンザス・スピードウェイ",
+     "start": "2027-05-09",
+     "end": "2027-05-09",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-05-09",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.12",
+     "name": "ドーバー",
+     "circuit": "ドーバー・モーター・スピードウェイ",
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-05-16",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "-",
+     "name": "オールスターレース",
+     "circuit": "ノース・ウィルクスボロ・スピードウェイ",
+     "start": "2027-05-23",
+     "end": "2027-05-23",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-05-23",
+       "time": false
+      }
+     ],
+     "note": "エキシビション（ポイント対象外）"
+    },
+    {
+     "label": "Rd.13",
+     "name": "コカ・コーラ600",
+     "circuit": "シャーロット・モーター・スピードウェイ",
+     "start": "2027-05-30",
+     "end": "2027-05-30",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-05-30",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.14",
+     "name": "ナッシュビル",
+     "circuit": "ナッシュビル・スーパースピードウェイ（オーバル）",
+     "start": "2027-06-06",
+     "end": "2027-06-06",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-06-06",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.15",
+     "name": "ポコノ",
+     "circuit": "ポコノ・レースウェイ",
+     "start": "2027-06-13",
+     "end": "2027-06-13",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-06-13",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.16",
+     "name": "ミシガン",
+     "circuit": "ミシガン・インターナショナル・スピードウェイ",
+     "start": "2027-06-20",
+     "end": "2027-06-20",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-06-20",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.17",
+     "name": "シカゴランド",
+     "circuit": "シカゴランド・スピードウェイ",
+     "start": "2027-06-27",
+     "end": "2027-06-27",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-06-27",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.18",
+     "name": "アイオワ",
+     "circuit": "アイオワ・スピードウェイ",
+     "start": "2027-07-04",
+     "end": "2027-07-04",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-07-04",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.19",
+     "name": "ソノマ",
+     "circuit": "ソノマ・レースウェイ",
+     "start": "2027-07-11",
+     "end": "2027-07-11",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-07-11",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.20",
+     "name": "アトランタ（夏）",
+     "circuit": "エコーパーク・スピードウェイ",
+     "start": "2027-07-18",
+     "end": "2027-07-18",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-07-18",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.21",
+     "name": "ブリックヤード400（インディアナポリス）",
+     "circuit": "インディアナポリス・モーター・スピードウェイ",
+     "start": "2027-07-25",
+     "end": "2027-07-25",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-07-25",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.22",
+     "name": "サンディエゴ",
+     "circuit": "コロナド海軍基地",
+     "start": "2027-08-01",
+     "end": "2027-08-01",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-08-01",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.23",
+     "name": "ブリストル・ナイトレース",
+     "circuit": "ブリストル・モーター・スピードウェイ",
+     "start": "2027-08-14",
+     "end": "2027-08-14",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-08-14",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.24",
+     "name": "ゲートウェイ",
+     "circuit": "ワールド・ワイド・テクノロジー・レースウェイ",
+     "start": "2027-08-22",
+     "end": "2027-08-22",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-08-22",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.25",
+     "name": "デイトナ（夏）",
+     "circuit": "デイトナ・インターナショナル・スピードウェイ",
+     "start": "2027-08-28",
+     "end": "2027-08-28",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-08-28",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.26",
+     "name": "サザン500（ダーリントン）",
+     "circuit": "ダーリントン・レースウェイ",
+     "start": "2027-09-05",
+     "end": "2027-09-05",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-09-05",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.27",
+     "name": "リッチモンド",
+     "circuit": "リッチモンド・レースウェイ",
+     "start": "2027-09-11",
+     "end": "2027-09-11",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-09-11",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.28",
+     "name": "ワトキンス・グレン",
+     "circuit": "ワトキンス・グレン・インターナショナル",
+     "start": "2027-09-19",
+     "end": "2027-09-19",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-09-19",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.29",
+     "name": "ニューハンプシャー",
+     "circuit": "ニューハンプシャー・モーター・スピードウェイ",
+     "start": "2027-09-26",
+     "end": "2027-09-26",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-09-26",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.30",
+     "name": "カンザス（秋）",
+     "circuit": "カンザス・スピードウェイ",
+     "start": "2027-10-03",
+     "end": "2027-10-03",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-10-03",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.31",
+     "name": "ラスベガス（秋）",
+     "circuit": "ラスベガス・モーター・スピードウェイ",
+     "start": "2027-10-10",
+     "end": "2027-10-10",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-10-10",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.32",
+     "name": "シャーロット・ローバル",
+     "circuit": "シャーロット・モーター・スピードウェイ（ローバル）",
+     "start": "2027-10-17",
+     "end": "2027-10-17",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-10-17",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.33",
+     "name": "フェニックス（秋）",
+     "circuit": "フェニックス・レースウェイ（オーバル）",
+     "start": "2027-10-24",
+     "end": "2027-10-24",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-10-24",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.34",
+     "name": "タラデガ（秋）",
+     "circuit": "タラデガ・スーパースピードウェイ",
+     "start": "2027-10-31",
+     "end": "2027-10-31",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-10-31",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.35",
+     "name": "マーティンズビル（秋）",
+     "circuit": "マーティンズビル・スピードウェイ",
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-11-07",
+       "time": false
+      }
+     ]
+    },
+    {
+     "label": "Rd.36",
+     "name": "チャンピオンシップ（ホームステッド）",
+     "circuit": "ホームステッド・マイアミ・スピードウェイ",
+     "start": "2027-11-14",
+     "end": "2027-11-14",
+     "sessions": [
+      {
+       "name": "決勝",
+       "start": "2027-11-14",
        "time": false
       }
      ]
