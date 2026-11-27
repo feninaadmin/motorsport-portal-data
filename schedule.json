@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-11-23",
+ "updated": "2026-11-27",
  "links": {
   "privacyPolicy": "https://studio.fenina.net/motorsport-privacy",
   "contact": "https://studio.fenina.net/motorsport-support",
@@ -557,6 +557,11 @@
    "en": "Postponed from December 2026 due to the situation in the Middle East",
    "it": "Rinviato da dicembre 2026 a causa della situazione in Medio Oriente",
    "es": "Aplazado desde diciembre de 2026 por la situación en Oriente Medio"
+  },
+  "全8戦（シーズン終了）": {
+   "en": "8 races (season finished)",
+   "it": "8 gare (stagione conclusa)",
+   "es": "8 carreras (temporada finalizada)"
   }
  },
  "seasons": [
@@ -7684,7 +7689,7 @@
   {
    "series": "WEC",
    "seasonLabel": "2026シーズン",
-   "summary": "全8戦",
+   "summary": "全8戦（シーズン終了）",
    "note": "ル・マン以外の決勝スタート時刻は未登録です。中東2戦はバルセロナ・モンツァに変更されました。",
    "rounds": [
     {
