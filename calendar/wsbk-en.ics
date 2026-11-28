@@ -1,0 +1,538 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FENINA STUDIO//Motorsport Portal//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WorldSBK (Motorsport Portal)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:be5198776b90eb261498@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:WSBK Australian Round Superpole
+LOCATION:Phillip Island
+DESCRIPTION:WorldSBK 2027 season Rd.1\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6cfbfbc5d1e20b60b631@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:WSBK Australian Round Race 1
+LOCATION:Phillip Island
+DESCRIPTION:WorldSBK 2027 season Rd.1\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c493e17428fe7c10f734@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:WSBK Australian Round Superpole Race
+LOCATION:Phillip Island
+DESCRIPTION:WorldSBK 2027 season Rd.1\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85eee968ae63f5360739@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:WSBK Australian Round Race 2
+LOCATION:Phillip Island
+DESCRIPTION:WorldSBK 2027 season Rd.1\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d7dcc7d51775667ab61@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:WSBK Portuguese Round Superpole
+LOCATION:Algarve (Portimão)
+DESCRIPTION:WorldSBK 2027 season Rd.2\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:54d5d8fdecd146d44ab2@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:WSBK Portuguese Round Race 1
+LOCATION:Algarve (Portimão)
+DESCRIPTION:WorldSBK 2027 season Rd.2\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:faf34f28bfc38764815a@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:WSBK Portuguese Round Superpole Race
+LOCATION:Algarve (Portimão)
+DESCRIPTION:WorldSBK 2027 season Rd.2\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d55ba75f0c60da7ff7e@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:WSBK Portuguese Round Race 2
+LOCATION:Algarve (Portimão)
+DESCRIPTION:WorldSBK 2027 season Rd.2\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:148828b494486306c850@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:WSBK Valencia Round Superpole
+LOCATION:Circuit Ricardo Tormo
+DESCRIPTION:WorldSBK 2027 season Rd.3\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d9a7639496dcc742abc@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:WSBK Valencia Round Race 1
+LOCATION:Circuit Ricardo Tormo
+DESCRIPTION:WorldSBK 2027 season Rd.3\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c85fe1f545fb955a6863@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:WSBK Valencia Round Superpole Race
+LOCATION:Circuit Ricardo Tormo
+DESCRIPTION:WorldSBK 2027 season Rd.3\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16b5e061fbe76a69c606@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:WSBK Valencia Round Race 2
+LOCATION:Circuit Ricardo Tormo
+DESCRIPTION:WorldSBK 2027 season Rd.3\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20f0c490907623e25411@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:WSBK Dutch Round Superpole
+LOCATION:Assen
+DESCRIPTION:WorldSBK 2027 season Rd.4\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3912aba96cdaac099d41@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:WSBK Dutch Round Race 1
+LOCATION:Assen
+DESCRIPTION:WorldSBK 2027 season Rd.4\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3803d4e73d492f35fa2@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:WSBK Dutch Round Superpole Race
+LOCATION:Assen
+DESCRIPTION:WorldSBK 2027 season Rd.4\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b99d01b0bb237f097ae6@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:WSBK Dutch Round Race 2
+LOCATION:Assen
+DESCRIPTION:WorldSBK 2027 season Rd.4\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06b1da4602a2639a82f7@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:WSBK Aragon Round Superpole
+LOCATION:MotorLand Aragón
+DESCRIPTION:WorldSBK 2027 season Rd.5\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d4ddd7753d165b82c527@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:WSBK Aragon Round Race 1
+LOCATION:MotorLand Aragón
+DESCRIPTION:WorldSBK 2027 season Rd.5\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e899119fb8e82734431@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:WSBK Aragon Round Superpole Race
+LOCATION:MotorLand Aragón
+DESCRIPTION:WorldSBK 2027 season Rd.5\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dfe80b65cb8155fe1af1@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:WSBK Aragon Round Race 2
+LOCATION:MotorLand Aragón
+DESCRIPTION:WorldSBK 2027 season Rd.5\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7b47612fde6469ee37d4@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:WSBK Czech Round Superpole
+LOCATION:Autodrom Most
+DESCRIPTION:WorldSBK 2027 season Rd.6\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f806f6e34e73a148358@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:WSBK Czech Round Race 1
+LOCATION:Autodrom Most
+DESCRIPTION:WorldSBK 2027 season Rd.6\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:802df40ae0e36eb7f754@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:WSBK Czech Round Superpole Race
+LOCATION:Autodrom Most
+DESCRIPTION:WorldSBK 2027 season Rd.6\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:594d68fbe19fc2a8f392@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:WSBK Czech Round Race 2
+LOCATION:Autodrom Most
+DESCRIPTION:WorldSBK 2027 season Rd.6\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0db38ee03d2928e935e1@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:WSBK Emilia-Romagna Round Superpole
+LOCATION:Misano
+DESCRIPTION:WorldSBK 2027 season Rd.7\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a944b7dcf6d959505691@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:WSBK Emilia-Romagna Round Race 1
+LOCATION:Misano
+DESCRIPTION:WorldSBK 2027 season Rd.7\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9641fb11e22e78ddab42@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:WSBK Emilia-Romagna Round Superpole Race
+LOCATION:Misano
+DESCRIPTION:WorldSBK 2027 season Rd.7\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcf1275629302ad4ccf3@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:WSBK Emilia-Romagna Round Race 2
+LOCATION:Misano
+DESCRIPTION:WorldSBK 2027 season Rd.7\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1375b36f5bc776e216e2@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:WSBK UK Round Superpole
+LOCATION:Donington Park
+DESCRIPTION:WorldSBK 2027 season Rd.8\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b001dc631fbc2ee1835f@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:WSBK UK Round Race 1
+LOCATION:Donington Park
+DESCRIPTION:WorldSBK 2027 season Rd.8\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04ee8ca11961d6a1221f@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:WSBK UK Round Superpole Race
+LOCATION:Donington Park
+DESCRIPTION:WorldSBK 2027 season Rd.8\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a01f42fdc42d33421025@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:WSBK UK Round Race 2
+LOCATION:Donington Park
+DESCRIPTION:WorldSBK 2027 season Rd.8\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e38eab90a5de7164f5de@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:WSBK French Round Superpole
+LOCATION:Magny-Cours
+DESCRIPTION:WorldSBK 2027 season Rd.9\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17ff986bbadf53e0c129@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:WSBK French Round Race 1
+LOCATION:Magny-Cours
+DESCRIPTION:WorldSBK 2027 season Rd.9\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7cfcc3c47ae69f36e3d@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:WSBK French Round Superpole Race
+LOCATION:Magny-Cours
+DESCRIPTION:WorldSBK 2027 season Rd.9\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e7bc5943e5015c816da8@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:WSBK French Round Race 2
+LOCATION:Magny-Cours
+DESCRIPTION:WorldSBK 2027 season Rd.9\nDates and times may change. Check ea
+ ch official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a48d2abb59dd76806814@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:WSBK Italian Round Superpole
+LOCATION:Cremona Circuit
+DESCRIPTION:WorldSBK 2027 season Rd.10\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f0278087cbca9bba32f@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:WSBK Italian Round Race 1
+LOCATION:Cremona Circuit
+DESCRIPTION:WorldSBK 2027 season Rd.10\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f0a523dd9a2810ba98@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:WSBK Italian Round Superpole Race
+LOCATION:Cremona Circuit
+DESCRIPTION:WorldSBK 2027 season Rd.10\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71cd6413f7acc5d547fa@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:WSBK Italian Round Race 2
+LOCATION:Cremona Circuit
+DESCRIPTION:WorldSBK 2027 season Rd.10\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d29ad28aab92377beb51@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:WSBK Estoril Round Superpole
+LOCATION:Circuito Estoril
+DESCRIPTION:WorldSBK 2027 season Rd.11\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d67b7837fe567a5636d9@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:WSBK Estoril Round Race 1
+LOCATION:Circuito Estoril
+DESCRIPTION:WorldSBK 2027 season Rd.11\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:44173355220d04972a64@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:WSBK Estoril Round Superpole Race
+LOCATION:Circuito Estoril
+DESCRIPTION:WorldSBK 2027 season Rd.11\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7b298a71985612f68799@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:WSBK Estoril Round Race 2
+LOCATION:Circuito Estoril
+DESCRIPTION:WorldSBK 2027 season Rd.11\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae91cd4ba517855fef34@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:WSBK Chinese Round Superpole
+LOCATION:Shanghai International Circuit
+DESCRIPTION:WorldSBK 2027 season Rd.12\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:526786a4bf3e58955ad1@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:WSBK Chinese Round Race 1
+LOCATION:Shanghai International Circuit
+DESCRIPTION:WorldSBK 2027 season Rd.12\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ffa65ea70afbda275883@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:WSBK Chinese Round Superpole Race
+LOCATION:Shanghai International Circuit
+DESCRIPTION:WorldSBK 2027 season Rd.12\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:68567e4434b91f6f6478@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:WSBK Chinese Round Race 2
+LOCATION:Shanghai International Circuit
+DESCRIPTION:WorldSBK 2027 season Rd.12\nDates and times may change. Check e
+ ach official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

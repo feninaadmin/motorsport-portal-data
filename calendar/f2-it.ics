@@ -1,0 +1,1346 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FENINA STUDIO//Motorsport Portal//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FIA F2 (Motorsport Portal)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:6df8d262c8d333310c46@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260305T224000Z
+DTEND:20260305T232500Z
+SUMMARY:F2 GP d'Australia Prove libere (stima)
+LOCATION:Albert Park
+DESCRIPTION:FIA F2 Stagione 2026 Rd.1\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64fcc454983f6d52defb@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260306T030000Z
+DTEND:20260306T033000Z
+SUMMARY:F2 GP d'Australia Qualifiche (stima)
+LOCATION:Albert Park
+DESCRIPTION:FIA F2 Stagione 2026 Rd.1\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:90600a23e1a4abbb3a3b@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260307T031500Z
+DTEND:20260307T041500Z
+SUMMARY:F2 GP d'Australia Sprint (stima)
+LOCATION:Albert Park
+DESCRIPTION:FIA F2 Stagione 2026 Rd.1\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8aa31f73c58fa5be9b@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260307T235500Z
+DTEND:20260308T005500Z
+SUMMARY:F2 GP d'Australia Gara (stima)
+LOCATION:Albert Park
+DESCRIPTION:FIA F2 Stagione 2026 Rd.1\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4dd431aab892b32a2a36@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260501T134000Z
+DTEND:20260501T142500Z
+SUMMARY:F2 GP di Miami Prove libere (stima)
+LOCATION:Autodromo Internazionale di Miami
+DESCRIPTION:FIA F2 Stagione 2026 Rd.4\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a7651086ed90e770c48@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260501T183000Z
+DTEND:20260501T190000Z
+SUMMARY:F2 GP di Miami Qualifiche (stima)
+LOCATION:Autodromo Internazionale di Miami
+DESCRIPTION:FIA F2 Stagione 2026 Rd.4\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6555b623c61c8d626121@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260502T181500Z
+DTEND:20260502T191500Z
+SUMMARY:F2 GP di Miami Sprint (stima)
+LOCATION:Autodromo Internazionale di Miami
+DESCRIPTION:FIA F2 Stagione 2026 Rd.4\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:41571577d0b31e8402bc@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260503T155500Z
+DTEND:20260503T165500Z
+SUMMARY:F2 GP di Miami Gara (stima)
+LOCATION:Autodromo Internazionale di Miami
+DESCRIPTION:FIA F2 Stagione 2026 Rd.4\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0a66691ceedfd1830af6@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260522T134000Z
+DTEND:20260522T142500Z
+SUMMARY:F2 GP del Canada Prove libere (stima)
+LOCATION:Circuito Gilles-Villeneuve
+DESCRIPTION:FIA F2 Stagione 2026 Rd.5\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ac53a6507d8704999af@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260522T183000Z
+DTEND:20260522T190000Z
+SUMMARY:F2 GP del Canada Qualifiche (stima)
+LOCATION:Circuito Gilles-Villeneuve
+DESCRIPTION:FIA F2 Stagione 2026 Rd.5\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd7db9903f9adc3a8758@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260523T181500Z
+DTEND:20260523T191500Z
+SUMMARY:F2 GP del Canada Sprint (stima)
+LOCATION:Circuito Gilles-Villeneuve
+DESCRIPTION:FIA F2 Stagione 2026 Rd.5\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5bbbbcb1d5d6b6bb8a0@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260524T155500Z
+DTEND:20260524T165500Z
+SUMMARY:F2 GP del Canada Gara (stima)
+LOCATION:Circuito Gilles-Villeneuve
+DESCRIPTION:FIA F2 Stagione 2026 Rd.5\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f19c099fa0b6de8cea6d@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260605T084000Z
+DTEND:20260605T092500Z
+SUMMARY:F2 GP di Monaco Prove libere (stima)
+LOCATION:Circuito di Monaco
+DESCRIPTION:FIA F2 Stagione 2026 Rd.6\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:790790fe9329a133c1d3@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260605T130000Z
+DTEND:20260605T133000Z
+SUMMARY:F2 GP di Monaco Qualifiche (stima)
+LOCATION:Circuito di Monaco
+DESCRIPTION:FIA F2 Stagione 2026 Rd.6\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f76f326901f5c15042b0@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260606T121500Z
+DTEND:20260606T131500Z
+SUMMARY:F2 GP di Monaco Sprint (stima)
+LOCATION:Circuito di Monaco
+DESCRIPTION:FIA F2 Stagione 2026 Rd.6\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0868765fb483b121db5c@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260607T085500Z
+DTEND:20260607T095500Z
+SUMMARY:F2 GP di Monaco Gara (stima)
+LOCATION:Circuito di Monaco
+DESCRIPTION:FIA F2 Stagione 2026 Rd.6\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dfe48ccf36830a56d739@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260612T084000Z
+DTEND:20260612T092500Z
+SUMMARY:F2 GP di Barcellona-Catalogna Prove libere (stima)
+LOCATION:Circuito di Barcellona-Catalogna
+DESCRIPTION:FIA F2 Stagione 2026 Rd.7\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc7956741be4f29cf7eb@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260612T130000Z
+DTEND:20260612T133000Z
+SUMMARY:F2 GP di Barcellona-Catalogna Qualifiche (stima)
+LOCATION:Circuito di Barcellona-Catalogna
+DESCRIPTION:FIA F2 Stagione 2026 Rd.7\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecac17f638fe09394008@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260613T121500Z
+DTEND:20260613T131500Z
+SUMMARY:F2 GP di Barcellona-Catalogna Sprint (stima)
+LOCATION:Circuito di Barcellona-Catalogna
+DESCRIPTION:FIA F2 Stagione 2026 Rd.7\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63eaaa7fe5aebf67b99b@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260614T085500Z
+DTEND:20260614T095500Z
+SUMMARY:F2 GP di Barcellona-Catalogna Gara (stima)
+LOCATION:Circuito di Barcellona-Catalogna
+DESCRIPTION:FIA F2 Stagione 2026 Rd.7\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c6c613919fd6e9eaa7d2@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260626T084000Z
+DTEND:20260626T092500Z
+SUMMARY:F2 GP d'Austria Prove libere (stima)
+LOCATION:Red Bull Ring
+DESCRIPTION:FIA F2 Stagione 2026 Rd.8\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d4fba68cc0fd2f3b47d2@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260626T130000Z
+DTEND:20260626T133000Z
+SUMMARY:F2 GP d'Austria Qualifiche (stima)
+LOCATION:Red Bull Ring
+DESCRIPTION:FIA F2 Stagione 2026 Rd.8\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9535f5b96b1de1db6b01@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260627T121500Z
+DTEND:20260627T131500Z
+SUMMARY:F2 GP d'Austria Sprint (stima)
+LOCATION:Red Bull Ring
+DESCRIPTION:FIA F2 Stagione 2026 Rd.8\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8672e36315703508947d@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260628T085500Z
+DTEND:20260628T095500Z
+SUMMARY:F2 GP d'Austria Gara (stima)
+LOCATION:Red Bull Ring
+DESCRIPTION:FIA F2 Stagione 2026 Rd.8\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2b702e79530e1978837c@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260703T084000Z
+DTEND:20260703T092500Z
+SUMMARY:F2 GP di Gran Bretagna Prove libere (stima)
+LOCATION:Silverstone
+DESCRIPTION:FIA F2 Stagione 2026 Rd.9\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fb267640a192ca45536@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260703T133000Z
+DTEND:20260703T140000Z
+SUMMARY:F2 GP di Gran Bretagna Qualifiche (stima)
+LOCATION:Silverstone
+DESCRIPTION:FIA F2 Stagione 2026 Rd.9\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b158d133fc6e1db0905f@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260704T131500Z
+DTEND:20260704T141500Z
+SUMMARY:F2 GP di Gran Bretagna Sprint (stima)
+LOCATION:Silverstone
+DESCRIPTION:FIA F2 Stagione 2026 Rd.9\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2980ba3b67abc5ef9844@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260705T095500Z
+DTEND:20260705T105500Z
+SUMMARY:F2 GP di Gran Bretagna Gara (stima)
+LOCATION:Silverstone
+DESCRIPTION:FIA F2 Stagione 2026 Rd.9\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afa2a837c6b0e8f2ae5b@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260717T084000Z
+DTEND:20260717T092500Z
+SUMMARY:F2 GP del Belgio Prove libere (stima)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:FIA F2 Stagione 2026 Rd.10\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9efc1eab5e01cf7a9766@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260717T130000Z
+DTEND:20260717T133000Z
+SUMMARY:F2 GP del Belgio Qualifiche (stima)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:FIA F2 Stagione 2026 Rd.10\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba6601686e75697de35d@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260718T121500Z
+DTEND:20260718T131500Z
+SUMMARY:F2 GP del Belgio Sprint (stima)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:FIA F2 Stagione 2026 Rd.10\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae0db791990b26082e3c@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260719T085500Z
+DTEND:20260719T095500Z
+SUMMARY:F2 GP del Belgio Gara (stima)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:FIA F2 Stagione 2026 Rd.10\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c95c9ade9a9804a9d78f@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260724T084000Z
+DTEND:20260724T092500Z
+SUMMARY:F2 GP d'Ungheria Prove libere (stima)
+LOCATION:Hungaroring
+DESCRIPTION:FIA F2 Stagione 2026 Rd.11\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5cdbaca65cf6009e3374@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260724T130000Z
+DTEND:20260724T133000Z
+SUMMARY:F2 GP d'Ungheria Qualifiche (stima)
+LOCATION:Hungaroring
+DESCRIPTION:FIA F2 Stagione 2026 Rd.11\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c76e023d89dda1cae03@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260725T121500Z
+DTEND:20260725T131500Z
+SUMMARY:F2 GP d'Ungheria Sprint (stima)
+LOCATION:Hungaroring
+DESCRIPTION:FIA F2 Stagione 2026 Rd.11\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1abf1bd21ec5c26c9115@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260726T085500Z
+DTEND:20260726T095500Z
+SUMMARY:F2 GP d'Ungheria Gara (stima)
+LOCATION:Hungaroring
+DESCRIPTION:FIA F2 Stagione 2026 Rd.11\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48cdc1d081baf9dcd0ea@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260904T074000Z
+DTEND:20260904T082500Z
+SUMMARY:F2 GP d'Italia Prove libere (stima)
+LOCATION:Monza
+DESCRIPTION:FIA F2 Stagione 2026 Rd.13\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa476efb771e19f9eadd@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260904T120000Z
+DTEND:20260904T123000Z
+SUMMARY:F2 GP d'Italia Qualifiche (stima)
+LOCATION:Monza
+DESCRIPTION:FIA F2 Stagione 2026 Rd.13\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63db3dac62a7a39038c4@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260905T121500Z
+DTEND:20260905T131500Z
+SUMMARY:F2 GP d'Italia Sprint (stima)
+LOCATION:Monza
+DESCRIPTION:FIA F2 Stagione 2026 Rd.13\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:003f810c482f54fc09a3@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260906T085500Z
+DTEND:20260906T095500Z
+SUMMARY:F2 GP d'Italia Gara (stima)
+LOCATION:Monza
+DESCRIPTION:FIA F2 Stagione 2026 Rd.13\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20207182b3a23accb8fd@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260911T084000Z
+DTEND:20260911T092500Z
+SUMMARY:F2 GP di Spagna Prove libere (stima)
+LOCATION:Madring (Madrid)
+DESCRIPTION:FIA F2 Stagione 2026 Rd.14\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ff5ca125fa0595e08d4@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260911T130000Z
+DTEND:20260911T133000Z
+SUMMARY:F2 GP di Spagna Qualifiche (stima)
+LOCATION:Madring (Madrid)
+DESCRIPTION:FIA F2 Stagione 2026 Rd.14\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:41e2831fd1b94bd76ce3@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260912T121500Z
+DTEND:20260912T131500Z
+SUMMARY:F2 GP di Spagna Sprint (stima)
+LOCATION:Madring (Madrid)
+DESCRIPTION:FIA F2 Stagione 2026 Rd.14\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adc27b3e8dff9e569195@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260913T085500Z
+DTEND:20260913T095500Z
+SUMMARY:F2 GP di Spagna Gara (stima)
+LOCATION:Madring (Madrid)
+DESCRIPTION:FIA F2 Stagione 2026 Rd.14\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f81275069638c971270c@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260924T054000Z
+DTEND:20260924T062500Z
+SUMMARY:F2 GP dell'Azerbaigian Prove libere (stima)
+LOCATION:Circuito cittadino di Baku
+DESCRIPTION:FIA F2 Stagione 2026 Rd.15\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:558c69ec57146adea61b@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260924T100000Z
+DTEND:20260924T103000Z
+SUMMARY:F2 GP dell'Azerbaigian Qualifiche (stima)
+LOCATION:Circuito cittadino di Baku
+DESCRIPTION:FIA F2 Stagione 2026 Rd.15\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42459d40f535d24da525@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260925T101500Z
+DTEND:20260925T111500Z
+SUMMARY:F2 GP dell'Azerbaigian Sprint (stima)
+LOCATION:Circuito cittadino di Baku
+DESCRIPTION:FIA F2 Stagione 2026 Rd.15\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:961a6676bdcdcc4becf7@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260926T065500Z
+DTEND:20260926T075500Z
+SUMMARY:F2 GP dell'Azerbaigian Gara (stima)
+LOCATION:Circuito cittadino di Baku
+DESCRIPTION:FIA F2 Stagione 2026 Rd.15\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:188e7ce259e032507d11@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261127T110000Z
+DTEND:20261127T114500Z
+SUMMARY:F2 GP del Qatar Prove libere
+LOCATION:Circuito Internazionale di Lusail
+DESCRIPTION:FIA F2 Stagione 2026 Rd.22\nDate e orari possono cambiare. Cont
+ rolla i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:146321b6a5b5c8e918b1@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261127T150000Z
+DTEND:20261127T153000Z
+SUMMARY:F2 GP del Qatar Qualifiche
+LOCATION:Circuito Internazionale di Lusail
+DESCRIPTION:FIA F2 Stagione 2026 Rd.22\nDate e orari possono cambiare. Cont
+ rolla i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9417accec93abf9d7ab0@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261128T161500Z
+DTEND:20261128T171500Z
+SUMMARY:F2 GP del Qatar Sprint
+LOCATION:Circuito Internazionale di Lusail
+DESCRIPTION:FIA F2 Stagione 2026 Rd.22\nDate e orari possono cambiare. Cont
+ rolla i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c67bc6f56e28deff2b14@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261129T120000Z
+DTEND:20261129T130000Z
+SUMMARY:F2 GP del Qatar Gara
+LOCATION:Circuito Internazionale di Lusail
+DESCRIPTION:FIA F2 Stagione 2026 Rd.22\nDate e orari possono cambiare. Cont
+ rolla i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a0e46d3b538ae0ba14@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261204T070500Z
+DTEND:20261204T075000Z
+SUMMARY:F2 GP di Abu Dhabi Prove libere
+LOCATION:Circuito di Yas Marina
+DESCRIPTION:FIA F2 Stagione 2026 Rd.23\nDate e orari possono cambiare. Cont
+ rolla i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f266a54cdfb3f9930288@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261204T110000Z
+DTEND:20261204T113000Z
+SUMMARY:F2 GP di Abu Dhabi Qualifiche
+LOCATION:Circuito di Yas Marina
+DESCRIPTION:FIA F2 Stagione 2026 Rd.23\nDate e orari possono cambiare. Cont
+ rolla i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:93d0edcde9a240d88375@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261205T121500Z
+DTEND:20261205T131500Z
+SUMMARY:F2 GP di Abu Dhabi Sprint
+LOCATION:Circuito di Yas Marina
+DESCRIPTION:FIA F2 Stagione 2026 Rd.23\nDate e orari possono cambiare. Cont
+ rolla i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f934ede78d9e79825e23@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261206T091500Z
+DTEND:20261206T101500Z
+SUMMARY:F2 GP di Abu Dhabi Gara
+LOCATION:Circuito di Yas Marina
+DESCRIPTION:FIA F2 Stagione 2026 Rd.23\nDate e orari possono cambiare. Cont
+ rolla i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:235ce92a480b4fc07efe@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270312T084000Z
+DTEND:20270312T092500Z
+SUMMARY:F2 GP del Bahrein Prove libere (stima)
+LOCATION:Circuito Internazionale del Bahrein
+DESCRIPTION:FIA F2 Stagione 2027 Rd.1\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:910d0d3b0223eb717092@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270312T133000Z
+DTEND:20270312T140000Z
+SUMMARY:F2 GP del Bahrein Qualifiche (stima)
+LOCATION:Circuito Internazionale del Bahrein
+DESCRIPTION:FIA F2 Stagione 2027 Rd.1\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:925fdc7158cebc8d55be@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270313T141500Z
+DTEND:20270313T151500Z
+SUMMARY:F2 GP del Bahrein Sprint (stima)
+LOCATION:Circuito Internazionale del Bahrein
+DESCRIPTION:FIA F2 Stagione 2027 Rd.1\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6cff0d6854f41b3a536c@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270314T105500Z
+DTEND:20270314T115500Z
+SUMMARY:F2 GP del Bahrein Gara (stima)
+LOCATION:Circuito Internazionale del Bahrein
+DESCRIPTION:FIA F2 Stagione 2027 Rd.1\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7da38e80247bf947bb73@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270319T104000Z
+DTEND:20270319T112500Z
+SUMMARY:F2 GP dell'Arabia Saudita Prove libere (stima)
+LOCATION:Circuito della Corniche di Gedda
+DESCRIPTION:FIA F2 Stagione 2027 Rd.2\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5bc9cbe6078caa6bf3c@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270319T150000Z
+DTEND:20270319T153000Z
+SUMMARY:F2 GP dell'Arabia Saudita Qualifiche (stima)
+LOCATION:Circuito della Corniche di Gedda
+DESCRIPTION:FIA F2 Stagione 2027 Rd.2\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:528b05da436abc010bf9@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270320T151500Z
+DTEND:20270320T161500Z
+SUMMARY:F2 GP dell'Arabia Saudita Sprint (stima)
+LOCATION:Circuito della Corniche di Gedda
+DESCRIPTION:FIA F2 Stagione 2027 Rd.2\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9b4dd830cd409ee77f6@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270321T125500Z
+DTEND:20270321T135500Z
+SUMMARY:F2 GP dell'Arabia Saudita Gara (stima)
+LOCATION:Circuito della Corniche di Gedda
+DESCRIPTION:FIA F2 Stagione 2027 Rd.2\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:344698ba5f74168f8db6@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270401T234000Z
+DTEND:20270402T002500Z
+SUMMARY:F2 GP d'Australia Prove libere (stima)
+LOCATION:Albert Park
+DESCRIPTION:FIA F2 Stagione 2027 Rd.3\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:177bbd05b8dd126f8ed5@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270402T043000Z
+DTEND:20270402T050000Z
+SUMMARY:F2 GP d'Australia Qualifiche (stima)
+LOCATION:Albert Park
+DESCRIPTION:FIA F2 Stagione 2027 Rd.3\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:637aa36124abff4659fa@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270403T041500Z
+DTEND:20270403T051500Z
+SUMMARY:F2 GP d'Australia Sprint (stima)
+LOCATION:Albert Park
+DESCRIPTION:FIA F2 Stagione 2027 Rd.3\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d43da05da1d497d5f6b9@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270404T005500Z
+DTEND:20270404T015500Z
+SUMMARY:F2 GP d'Australia Gara (stima)
+LOCATION:Albert Park
+DESCRIPTION:FIA F2 Stagione 2027 Rd.3\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adcae3c6163b5022ee6a@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270521T134000Z
+DTEND:20270521T142500Z
+SUMMARY:F2 GP del Canada Prove libere (stima)
+LOCATION:Circuito Gilles-Villeneuve
+DESCRIPTION:FIA F2 Stagione 2027 Rd.7\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1de80688d5a428d7b7d0@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270521T183000Z
+DTEND:20270521T190000Z
+SUMMARY:F2 GP del Canada Qualifiche (stima)
+LOCATION:Circuito Gilles-Villeneuve
+DESCRIPTION:FIA F2 Stagione 2027 Rd.7\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e1168fe10ddd8b608a2@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270522T181500Z
+DTEND:20270522T191500Z
+SUMMARY:F2 GP del Canada Sprint (stima)
+LOCATION:Circuito Gilles-Villeneuve
+DESCRIPTION:FIA F2 Stagione 2027 Rd.7\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f141076d041251f662f@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270523T155500Z
+DTEND:20270523T165500Z
+SUMMARY:F2 GP del Canada Gara (stima)
+LOCATION:Circuito Gilles-Villeneuve
+DESCRIPTION:FIA F2 Stagione 2027 Rd.7\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9817b7e7885f671dc98a@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270604T084000Z
+DTEND:20270604T092500Z
+SUMMARY:F2 GP di Monaco Prove libere (stima)
+LOCATION:Circuito di Monaco
+DESCRIPTION:FIA F2 Stagione 2027 Rd.8\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8a632b2f13a835eee213@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270604T133000Z
+DTEND:20270604T140000Z
+SUMMARY:F2 GP di Monaco Qualifiche (stima)
+LOCATION:Circuito di Monaco
+DESCRIPTION:FIA F2 Stagione 2027 Rd.8\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7375d8b4f6bceb215bcc@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270605T121500Z
+DTEND:20270605T131500Z
+SUMMARY:F2 GP di Monaco Sprint (stima)
+LOCATION:Circuito di Monaco
+DESCRIPTION:FIA F2 Stagione 2027 Rd.8\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c3ad130d24a03f5b048@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270606T085500Z
+DTEND:20270606T095500Z
+SUMMARY:F2 GP di Monaco Gara (stima)
+LOCATION:Circuito di Monaco
+DESCRIPTION:FIA F2 Stagione 2027 Rd.8\nL'orario è una stima e verrà aggio
+ rnato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controlla
+  i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ffd4f767852112e115be@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270702T084000Z
+DTEND:20270702T092500Z
+SUMMARY:F2 GP di Gran Bretagna Prove libere (stima)
+LOCATION:Silverstone
+DESCRIPTION:FIA F2 Stagione 2027 Rd.10\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:49bb77b081c5d8e15d4a@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270702T133000Z
+DTEND:20270702T140000Z
+SUMMARY:F2 GP di Gran Bretagna Qualifiche (stima)
+LOCATION:Silverstone
+DESCRIPTION:FIA F2 Stagione 2027 Rd.10\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07435722b8dcbee49549@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270703T131500Z
+DTEND:20270703T141500Z
+SUMMARY:F2 GP di Gran Bretagna Sprint (stima)
+LOCATION:Silverstone
+DESCRIPTION:FIA F2 Stagione 2027 Rd.10\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c030a417fbe19aad9fc2@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270704T095500Z
+DTEND:20270704T105500Z
+SUMMARY:F2 GP di Gran Bretagna Gara (stima)
+LOCATION:Silverstone
+DESCRIPTION:FIA F2 Stagione 2027 Rd.10\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:84f29c386b42fbc1be96@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270709T084000Z
+DTEND:20270709T092500Z
+SUMMARY:F2 GP d'Austria Prove libere (stima)
+LOCATION:Red Bull Ring
+DESCRIPTION:FIA F2 Stagione 2027 Rd.11\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d9308894cafb76810d9@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270709T130000Z
+DTEND:20270709T133000Z
+SUMMARY:F2 GP d'Austria Qualifiche (stima)
+LOCATION:Red Bull Ring
+DESCRIPTION:FIA F2 Stagione 2027 Rd.11\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a58a751e757cbad1f82e@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270710T121500Z
+DTEND:20270710T131500Z
+SUMMARY:F2 GP d'Austria Sprint (stima)
+LOCATION:Red Bull Ring
+DESCRIPTION:FIA F2 Stagione 2027 Rd.11\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bdf1a21617c8b096398f@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270711T085500Z
+DTEND:20270711T095500Z
+SUMMARY:F2 GP d'Austria Gara (stima)
+LOCATION:Red Bull Ring
+DESCRIPTION:FIA F2 Stagione 2027 Rd.11\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7e7b02026bb0e0d7c1a@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270903T074000Z
+DTEND:20270903T082500Z
+SUMMARY:F2 GP d'Italia Prove libere (stima)
+LOCATION:Monza
+DESCRIPTION:FIA F2 Stagione 2027 Rd.14\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33505b024254367041f5@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270903T123000Z
+DTEND:20270903T130000Z
+SUMMARY:F2 GP d'Italia Qualifiche (stima)
+LOCATION:Monza
+DESCRIPTION:FIA F2 Stagione 2027 Rd.14\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9dba1df60f5ffecb267@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270904T121500Z
+DTEND:20270904T131500Z
+SUMMARY:F2 GP d'Italia Sprint (stima)
+LOCATION:Monza
+DESCRIPTION:FIA F2 Stagione 2027 Rd.14\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:65586990ffcb02fd8ee1@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270905T085500Z
+DTEND:20270905T095500Z
+SUMMARY:F2 GP d'Italia Gara (stima)
+LOCATION:Monza
+DESCRIPTION:FIA F2 Stagione 2027 Rd.14\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05be800d74449289a4e4@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270910T084000Z
+DTEND:20270910T092500Z
+SUMMARY:F2 GP di Spagna Prove libere (stima)
+LOCATION:Madring (Madrid)
+DESCRIPTION:FIA F2 Stagione 2027 Rd.15\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63fdaf6cb90b14d6f27e@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270910T130000Z
+DTEND:20270910T133000Z
+SUMMARY:F2 GP di Spagna Qualifiche (stima)
+LOCATION:Madring (Madrid)
+DESCRIPTION:FIA F2 Stagione 2027 Rd.15\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a92dffed5b14961fb47@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270911T121500Z
+DTEND:20270911T131500Z
+SUMMARY:F2 GP di Spagna Sprint (stima)
+LOCATION:Madring (Madrid)
+DESCRIPTION:FIA F2 Stagione 2027 Rd.15\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f324481b474a0fd56c35@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270912T085500Z
+DTEND:20270912T095500Z
+SUMMARY:F2 GP di Spagna Gara (stima)
+LOCATION:Madring (Madrid)
+DESCRIPTION:FIA F2 Stagione 2027 Rd.15\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:209a5dd6ffa37511cecd@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270924T054000Z
+DTEND:20270924T062500Z
+SUMMARY:F2 GP dell'Azerbaigian Prove libere (stima)
+LOCATION:Circuito cittadino di Baku
+DESCRIPTION:FIA F2 Stagione 2027 Rd.16\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:170302a96eeedc6f1bda@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270924T100000Z
+DTEND:20270924T103000Z
+SUMMARY:F2 GP dell'Azerbaigian Qualifiche (stima)
+LOCATION:Circuito cittadino di Baku
+DESCRIPTION:FIA F2 Stagione 2027 Rd.16\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e71f7331439a8535e17@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270925T101500Z
+DTEND:20270925T111500Z
+SUMMARY:F2 GP dell'Azerbaigian Sprint (stima)
+LOCATION:Circuito cittadino di Baku
+DESCRIPTION:FIA F2 Stagione 2027 Rd.16\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b54cb9b625e81524f777@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270926T065500Z
+DTEND:20270926T075500Z
+SUMMARY:F2 GP dell'Azerbaigian Gara (stima)
+LOCATION:Circuito cittadino di Baku
+DESCRIPTION:FIA F2 Stagione 2027 Rd.16\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66829e0a031b587a8f17@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271001T074000Z
+DTEND:20271001T082500Z
+SUMMARY:F2 GP di Turchia Prove libere (stima)
+LOCATION:Istanbul Park
+DESCRIPTION:FIA F2 Stagione 2027 Rd.17\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a638fe114735ef266dc@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271001T120000Z
+DTEND:20271001T123000Z
+SUMMARY:F2 GP di Turchia Qualifiche (stima)
+LOCATION:Istanbul Park
+DESCRIPTION:FIA F2 Stagione 2027 Rd.17\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1bb89f07778816072a8d@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271002T111500Z
+DTEND:20271002T121500Z
+SUMMARY:F2 GP di Turchia Sprint (stima)
+LOCATION:Istanbul Park
+DESCRIPTION:FIA F2 Stagione 2027 Rd.17\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed922f265d25f6f14b32@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271003T075500Z
+DTEND:20271003T085500Z
+SUMMARY:F2 GP di Turchia Gara (stima)
+LOCATION:Istanbul Park
+DESCRIPTION:FIA F2 Stagione 2027 Rd.17\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4aa307062f536e3d557@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271029T154000Z
+DTEND:20271029T162500Z
+SUMMARY:F2 GP di Città del Messico Prove libere (stima)
+LOCATION:Autódromo Hermanos Rodríguez
+DESCRIPTION:FIA F2 Stagione 2027 Rd.20\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d96e2a85742b02e5389a@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271029T200000Z
+DTEND:20271029T203000Z
+SUMMARY:F2 GP di Città del Messico Qualifiche (stima)
+LOCATION:Autódromo Hermanos Rodríguez
+DESCRIPTION:FIA F2 Stagione 2027 Rd.20\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8a60ada051fbe0762856@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271030T191500Z
+DTEND:20271030T201500Z
+SUMMARY:F2 GP di Città del Messico Sprint (stima)
+LOCATION:Autódromo Hermanos Rodríguez
+DESCRIPTION:FIA F2 Stagione 2027 Rd.20\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2857032b7e844cbeaf9@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271031T155500Z
+DTEND:20271031T165500Z
+SUMMARY:F2 GP di Città del Messico Gara (stima)
+LOCATION:Autódromo Hermanos Rodríguez
+DESCRIPTION:FIA F2 Stagione 2027 Rd.20\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eccdce5ba4df3ce686b1@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271203T104000Z
+DTEND:20271203T112500Z
+SUMMARY:F2 GP del Qatar Prove libere (stima)
+LOCATION:Circuito Internazionale di Lusail
+DESCRIPTION:FIA F2 Stagione 2027 Rd.23\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac329568ba5afc57b89@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271203T153000Z
+DTEND:20271203T160000Z
+SUMMARY:F2 GP del Qatar Qualifiche (stima)
+LOCATION:Circuito Internazionale di Lusail
+DESCRIPTION:FIA F2 Stagione 2027 Rd.23\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acdb816dedfb1c28121c@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271204T161500Z
+DTEND:20271204T171500Z
+SUMMARY:F2 GP del Qatar Sprint (stima)
+LOCATION:Circuito Internazionale di Lusail
+DESCRIPTION:FIA F2 Stagione 2027 Rd.23\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fd5ac2039f9744e8636@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271205T115500Z
+DTEND:20271205T125500Z
+SUMMARY:F2 GP del Qatar Gara (stima)
+LOCATION:Circuito Internazionale di Lusail
+DESCRIPTION:FIA F2 Stagione 2027 Rd.23\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e60446eaa15e4d1cb2e@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271210T064000Z
+DTEND:20271210T072500Z
+SUMMARY:F2 GP di Abu Dhabi Prove libere (stima)
+LOCATION:Circuito di Yas Marina
+DESCRIPTION:FIA F2 Stagione 2027 Rd.24\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06bbc84890b4c24decb7@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271210T113000Z
+DTEND:20271210T120000Z
+SUMMARY:F2 GP di Abu Dhabi Qualifiche (stima)
+LOCATION:Circuito di Yas Marina
+DESCRIPTION:FIA F2 Stagione 2027 Rd.24\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f4d476cb617bd14cc13@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271211T121500Z
+DTEND:20271211T131500Z
+SUMMARY:F2 GP di Abu Dhabi Sprint (stima)
+LOCATION:Circuito di Yas Marina
+DESCRIPTION:FIA F2 Stagione 2027 Rd.24\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7410be44873132f2deb8@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20271212T085500Z
+DTEND:20271212T095500Z
+SUMMARY:F2 GP di Abu Dhabi Gara (stima)
+LOCATION:Circuito di Yas Marina
+DESCRIPTION:FIA F2 Stagione 2027 Rd.24\nL'orario è una stima e verrà aggi
+ ornato dopo l'annuncio ufficiale.\nDate e orari possono cambiare. Controll
+ a i siti ufficiali per le informazioni aggiornate.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

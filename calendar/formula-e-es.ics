@@ -1,0 +1,343 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FENINA STUDIO//Motorsport Portal//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Formula E (Motorsport Portal)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:be4b1f0a64127960173e@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270116T164000Z
+DTEND:20270116T175000Z
+SUMMARY:FE E-Prix de Ciudad de México Clasificación (estimado)
+LOCATION:Autódromo Hermanos Rodríguez
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.1\nLa hora es una
+  estimación y se actualizará tras el anuncio oficial.\nLas fechas y hora
+ s pueden cambiar. Consulta las webs oficiales para la información más re
+ ciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:69098990c16b809e0086@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270116T210500Z
+DTEND:20270116T220500Z
+SUMMARY:FE E-Prix de Ciudad de México Carrera (estimado)
+LOCATION:Autódromo Hermanos Rodríguez
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.1\nLa hora es una
+  estimación y se actualizará tras el anuncio oficial.\nLas fechas y hora
+ s pueden cambiar. Consulta las webs oficiales para la información más re
+ ciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1180147b82b11c31dfe9@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:FE E-Prix de Austin Carrera
+LOCATION:Circuito de las Américas
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.2\nLas fechas y h
+ oras pueden cambiar. Consulta las webs oficiales para la información más
+  reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7933a8ba24e6d244b5c7@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FE E-Prix de Miami Carrera
+LOCATION:Autódromo Internacional de Miami
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.3\nLas fechas y h
+ oras pueden cambiar. Consulta las webs oficiales para la información más
+  reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1abcc4e2d4c8b43e1a4@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:FE E-Prix de São Paulo Carrera
+LOCATION:Sambódromo de Anhembi
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.4\nLas fechas y h
+ oras pueden cambiar. Consulta las webs oficiales para la información más
+  reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e05535a29d13ed22506d@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:FE E-Prix de Sanya Carrera
+LOCATION:Circuito de Haitang Bay
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.5\nLas fechas y h
+ oras pueden cambiar. Consulta las webs oficiales para la información más
+  reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:672acd79e038bba7b699@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261217T170000Z
+DTEND:20261217T174000Z
+SUMMARY:FE E-Prix de Yeda Libres 1 (estimado)
+LOCATION:Circuito de la Corniche de Yeda
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.6-7\nLa hora es u
+ na estimación y se actualizará tras el anuncio oficial.\nLas fechas y ho
+ ras pueden cambiar. Consulta las webs oficiales para la información más 
+ reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a2620971d9aa6735ee01@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261218T103000Z
+DTEND:20261218T111000Z
+SUMMARY:FE E-Prix de Yeda Libres 2 (estimado)
+LOCATION:Circuito de la Corniche de Yeda
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.6-7\nLa hora es u
+ na estimación y se actualizará tras el anuncio oficial.\nLas fechas y ho
+ ras pueden cambiar. Consulta las webs oficiales para la información más 
+ reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67506d9e8f04da1ba4b0@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261218T124000Z
+DTEND:20261218T135000Z
+SUMMARY:FE E-Prix de Yeda Clasificación (estimado)
+LOCATION:Circuito de la Corniche de Yeda
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.6-7\nLa hora es u
+ na estimación y se actualizará tras el anuncio oficial.\nLas fechas y ho
+ ras pueden cambiar. Consulta las webs oficiales para la información más 
+ reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e34f06e0531b5dea256a@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261218T170000Z
+DTEND:20261218T180000Z
+SUMMARY:FE E-Prix de Yeda Carrera 1 (estimado)
+LOCATION:Circuito de la Corniche de Yeda
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.6-7\nLa hora es u
+ na estimación y se actualizará tras el anuncio oficial.\nLas fechas y ho
+ ras pueden cambiar. Consulta las webs oficiales para la información más 
+ reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62ffd0561b20a21277e1@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261219T103000Z
+DTEND:20261219T111000Z
+SUMMARY:FE E-Prix de Yeda Libres 3 (estimado)
+LOCATION:Circuito de la Corniche de Yeda
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.6-7\nLa hora es u
+ na estimación y se actualizará tras el anuncio oficial.\nLas fechas y ho
+ ras pueden cambiar. Consulta las webs oficiales para la información más 
+ reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2735f822adb604e760cf@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261219T124000Z
+DTEND:20261219T135000Z
+SUMMARY:FE E-Prix de Yeda Clasificación (estimado)
+LOCATION:Circuito de la Corniche de Yeda
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.6-7\nLa hora es u
+ na estimación y se actualizará tras el anuncio oficial.\nLas fechas y ho
+ ras pueden cambiar. Consulta las webs oficiales para la información más 
+ reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:779d4af2658d37323405@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T180000Z
+SUMMARY:FE E-Prix de Yeda Carrera 2 (estimado)
+LOCATION:Circuito de la Corniche de Yeda
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.6-7\nLa hora es u
+ na estimación y se actualizará tras el anuncio oficial.\nLas fechas y ho
+ ras pueden cambiar. Consulta las webs oficiales para la información más 
+ reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e12785c255bfb3207213@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:FE E-Prix de Mónaco Carrera 1
+LOCATION:Circuito de Mónaco
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.8-9\nLas fechas y
+  horas pueden cambiar. Consulta las webs oficiales para la información m
+ ás reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:049d94d35c78b3d2a46c@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:FE E-Prix de Mónaco Carrera 2
+LOCATION:Circuito de Mónaco
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.8-9\nLas fechas y
+  horas pueden cambiar. Consulta las webs oficiales para la información m
+ ás reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b83fd57c1c8987701f58@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:FE E-Prix de Berlín Carrera 1
+LOCATION:Aeropuerto de Tempelhof
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.10-11\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7b11307a0414fd422b8@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:FE E-Prix de Berlín Carrera 2
+LOCATION:Aeropuerto de Tempelhof
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.10-11\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7032bb26bddd18b77757@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:FE E-Prix de Londres Carrera 1
+LOCATION:Brands Hatch
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.12-13\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3c7defdf39659032edd@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:FE E-Prix de Londres Carrera 2
+LOCATION:Brands Hatch
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.12-13\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d95553db44141e57aaad@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:FE E-Prix de Zandvoort Carrera 1
+LOCATION:Zandvoort
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.14-15\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d07df86e746dfbf7619@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:FE E-Prix de Zandvoort Carrera 2
+LOCATION:Zandvoort
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.14-15\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c1c2c00656475fb6364@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:FE E-Prix de Madrid Carrera 1
+LOCATION:Jarama
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.16-17\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:234ee30deb2660756773@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:FE E-Prix de Madrid Carrera 2
+LOCATION:Jarama
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.16-17\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2b241f580f27546a8634@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:FE E-Prix de Shanghái Carrera 1
+LOCATION:Circuito Internacional de Shanghái
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.18-19\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e456c4cd8151609d3a3@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:FE E-Prix de Shanghái Carrera 2
+LOCATION:Circuito Internacional de Shanghái
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.18-19\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62653eb3705de379653d@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:FE E-Prix de Tokio Carrera 1
+LOCATION:Circuito urbano de Tokio
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.20-21\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c960efdf1aa4e17bb9b@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:FE E-Prix de Tokio Carrera 2
+LOCATION:Circuito urbano de Tokio
+DESCRIPTION:Formula E Temporada 2026-27 (Temporada 13) Rd.20-21\nLas fechas
+  y horas pueden cambiar. Consulta las webs oficiales para la información 
+ más reciente.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

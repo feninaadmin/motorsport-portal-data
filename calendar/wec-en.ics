@@ -1,0 +1,248 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FENINA STUDIO//Motorsport Portal//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FIA WEC (Motorsport Portal)
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:4c905172dbc9865aab0c@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:WEC 6 Hours of Imola Race
+LOCATION:Imola
+DESCRIPTION:FIA WEC 2026 season Rd.1\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe1a781ab8c6b794e16@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:WEC 6 Hours of Spa-Francorchamps Race
+LOCATION:Spa-Francorchamps
+DESCRIPTION:FIA WEC 2026 season Rd.2\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dff970093b24621419ed@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20260613T140000Z
+DTEND:20260613T200000Z
+SUMMARY:WEC 24 Hours of Le Mans Race start
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:FIA WEC 2026 season Rd.3\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9dc625d323a60987bb4@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:WEC 6 Hours of São Paulo Race
+LOCATION:Interlagos
+DESCRIPTION:FIA WEC 2026 season Rd.4\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:303dde573d93861c137f@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:WEC Lone Star Le Mans Race
+LOCATION:Circuit of the Americas
+DESCRIPTION:FIA WEC 2026 season Rd.5\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:14f46dbee987ab3d0392@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:WEC 6 Hours of Fuji Race
+LOCATION:Fuji Speedway
+DESCRIPTION:FIA WEC 2026 season Rd.6\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f355b8dc0a93510a1d56@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:WEC 6 Hours of Barcelona Race
+LOCATION:Circuit de Barcelona-Catalunya
+DESCRIPTION:FIA WEC 2026 season Rd.7\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1d28c61bd556100c7b5@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261106T100000Z
+DTEND:20261106T113000Z
+SUMMARY:WEC 6 Hours of Monza Practice 1 (est.)
+LOCATION:Monza
+DESCRIPTION:FIA WEC 2026 season Rd.8\nThe time is an estimate and will be u
+ pdated once announced.\nDates and times may change. Check each official we
+ bsite for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0724d50acbad722abb13@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261107T140000Z
+DTEND:20261107T144000Z
+SUMMARY:WEC 6 Hours of Monza Qualifying & Hyperpole (est.)
+LOCATION:Monza
+DESCRIPTION:FIA WEC 2026 season Rd.8\nThe time is an estimate and will be u
+ pdated once announced.\nDates and times may change. Check each official we
+ bsite for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09f4f1eef60a4d2c4d29@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20261108T110000Z
+DTEND:20261108T170000Z
+SUMMARY:WEC 6 Hours of Monza Race (est.)
+LOCATION:Monza
+DESCRIPTION:FIA WEC 2026 season Rd.8\nThe time is an estimate and will be u
+ pdated once announced.\nDates and times may change. Check each official we
+ bsite for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b2d1548574f1229cfc12@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270325T090000Z
+DTEND:20270325T103000Z
+SUMMARY:WEC Qatar 1812km Practice 1 (est.)
+LOCATION:Lusail International Circuit
+DESCRIPTION:FIA WEC 2027 season Rd.1\nThe time is an estimate and will be u
+ pdated once announced.\nDates and times may change. Check each official we
+ bsite for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51d2937051e5a352e378@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270326T140000Z
+DTEND:20270326T144000Z
+SUMMARY:WEC Qatar 1812km Qualifying & Hyperpole (est.)
+LOCATION:Lusail International Circuit
+DESCRIPTION:FIA WEC 2027 season Rd.1\nThe time is an estimate and will be u
+ pdated once announced.\nDates and times may change. Check each official we
+ bsite for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3a554e08a8bd6f6bc7b@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270327T080000Z
+DTEND:20270327T140000Z
+SUMMARY:WEC Qatar 1812km Race (est.)
+LOCATION:Lusail International Circuit
+DESCRIPTION:FIA WEC 2027 season Rd.1\nThe time is an estimate and will be u
+ pdated once announced.\nDates and times may change. Check each official we
+ bsite for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb78721beb31eac4d8ac@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:WEC 6 Hours of Imola Race
+LOCATION:Imola
+DESCRIPTION:FIA WEC 2027 season Rd.2\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ae29852430a7eb8d05a@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:WEC 6 Hours of Silverstone Race
+LOCATION:Silverstone
+DESCRIPTION:FIA WEC 2027 season Rd.3\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c1c2f0513b9f45598ca2@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:WEC 6 Hours of Spa-Francorchamps Race
+LOCATION:Spa-Francorchamps
+DESCRIPTION:FIA WEC 2027 season Rd.4\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64386688b65a998fa233@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART:20270612T140000Z
+DTEND:20270612T200000Z
+SUMMARY:WEC 24 Hours of Le Mans Race start (est.)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:FIA WEC 2027 season Rd.5\nThe time is an estimate and will be u
+ pdated once announced.\nDates and times may change. Check each official we
+ bsite for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:726851605e389e4ed56d@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:WEC 6 Hours of São Paulo Race
+LOCATION:Interlagos
+DESCRIPTION:FIA WEC 2027 season Rd.6\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:69ea4467a28936aa6baf@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:WEC Lone Star Le Mans Race
+LOCATION:Circuit of the Americas
+DESCRIPTION:FIA WEC 2027 season Rd.7\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:99975ff02d886ff110a0@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:WEC 6 Hours of Fuji Race
+LOCATION:Fuji Speedway
+DESCRIPTION:FIA WEC 2027 season Rd.8\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7314fa85c6fde6c82b8b@motorsport-portal
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:WEC 8 Hours of Bahrain Race
+LOCATION:Bahrain International Circuit
+DESCRIPTION:FIA WEC 2027 season Rd.9\nDates and times may change. Check eac
+ h official website for the latest information.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

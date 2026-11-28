@@ -1,0 +1,952 @@
+{
+ "2026-27シーズン（シーズン13）": {
+  "en": "2026-27 season (Season 13)",
+  "it": "Stagione 2026-27 (Stagione 13)",
+  "es": "Temporada 2026-27 (Temporada 13)"
+ },
+ "2026シーズン": {
+  "en": "2026 season",
+  "it": "Stagione 2026",
+  "es": "Temporada 2026"
+ },
+ "2027シーズン": {
+  "en": "2027 season",
+  "it": "Stagione 2027",
+  "es": "Temporada 2027"
+ },
+ "WWTレースウェイ（オーバル）": {
+  "en": "World Wide Technology Raceway (oval)",
+  "it": "World Wide Technology Raceway (ovale)",
+  "es": "World Wide Technology Raceway (óvalo)"
+ },
+ "アイルトン・セナ・サーキット（ゴイアニア）": {
+  "en": "Autódromo Ayrton Senna (Goiânia)",
+  "it": "Autodromo Ayrton Senna (Goiânia)",
+  "es": "Autódromo Ayrton Senna (Goiânia)"
+ },
+ "アウトドローム・モスト": {
+  "en": "Autodrom Most",
+  "it": "Autodrom Most",
+  "es": "Autodrom Most"
+ },
+ "アゼルバイジャンGP": {
+  "en": "Azerbaijan GP",
+  "it": "GP dell'Azerbaigian",
+  "es": "GP de Azerbaiyán"
+ },
+ "アッセン": {
+  "en": "Assen",
+  "it": "Assen",
+  "es": "Assen"
+ },
+ "アデレード市街地コース": {
+  "en": "Adelaide Street Circuit",
+  "it": "Circuito cittadino di Adelaide",
+  "es": "Circuito urbano de Adelaida"
+ },
+ "アニェンビ・サンボドローモ": {
+  "en": "Anhembi Sambadrome",
+  "it": "Sambodromo dell'Anhembi",
+  "es": "Sambódromo de Anhembi"
+ },
+ "アブダビGP": {
+  "en": "Abu Dhabi GP",
+  "it": "GP di Abu Dhabi",
+  "es": "GP de Abu Dabi"
+ },
+ "アメリカGP": {
+  "en": "United States GP",
+  "it": "GP degli Stati Uniti",
+  "es": "GP de Estados Unidos"
+ },
+ "アメリカズGP": {
+  "en": "Grand Prix of the Americas",
+  "it": "GP delle Americhe",
+  "es": "GP de las Américas"
+ },
+ "アラゴンGP": {
+  "en": "Aragon GP",
+  "it": "GP d'Aragona",
+  "es": "GP de Aragón"
+ },
+ "アラゴンラウンド": {
+  "en": "Aragon Round",
+  "it": "Round di Aragón",
+  "es": "Ronda de Aragón"
+ },
+ "アラバマGP": {
+  "en": "Grand Prix of Alabama",
+  "it": "GP dell'Alabama",
+  "es": "GP de Alabama"
+ },
+ "アルガルヴェ（ポルティマン）": {
+  "en": "Algarve (Portimão)",
+  "it": "Autodromo dell'Algarve (Portimão)",
+  "es": "Autódromo del Algarve (Portimão)"
+ },
+ "アルゼンチンGP": {
+  "en": "Argentine GP",
+  "it": "GP d'Argentina",
+  "es": "GP de Argentina"
+ },
+ "アルバート・パーク": {
+  "en": "Albert Park",
+  "it": "Albert Park",
+  "es": "Albert Park"
+ },
+ "アーリントンGP": {
+  "en": "Grand Prix of Arlington",
+  "it": "GP di Arlington",
+  "es": "GP de Arlington"
+ },
+ "アーリントン市街地": {
+  "en": "Streets of Arlington",
+  "it": "Circuito cittadino di Arlington",
+  "es": "Circuito urbano de Arlington"
+ },
+ "イギリスGP": {
+  "en": "British GP",
+  "it": "GP di Gran Bretagna",
+  "es": "GP de Gran Bretaña"
+ },
+ "イギリスラウンド": {
+  "en": "UK Round",
+  "it": "Round del Regno Unito",
+  "es": "Ronda del Reino Unido"
+ },
+ "イスタンブール・パーク": {
+  "en": "Istanbul Park",
+  "it": "Istanbul Park",
+  "es": "Istanbul Park"
+ },
+ "イタリアGP": {
+  "en": "Italian GP",
+  "it": "GP d'Italia",
+  "es": "GP de Italia"
+ },
+ "イタリアラウンド": {
+  "en": "Italian Round",
+  "it": "Round d'Italia",
+  "es": "Ronda de Italia"
+ },
+ "イモラ": {
+  "en": "Imola",
+  "it": "Imola",
+  "es": "Imola"
+ },
+ "イモラ6時間": {
+  "en": "6 Hours of Imola",
+  "it": "6 Ore di Imola",
+  "es": "6 Horas de Imola"
+ },
+ "インテルラゴス": {
+  "en": "Interlagos",
+  "it": "Interlagos",
+  "es": "Interlagos"
+ },
+ "インディアナポリス500": {
+  "en": "Indianapolis 500",
+  "it": "500 Miglia di Indianapolis",
+  "es": "500 Millas de Indianápolis"
+ },
+ "インディアナポリスGP": {
+  "en": "Indianapolis GP (road course)",
+  "it": "GP di Indianapolis (stradale)",
+  "es": "GP de Indianápolis (circuito mixto)"
+ },
+ "インディアナポリス・モーター・スピードウェイ": {
+  "en": "Indianapolis Motor Speedway",
+  "it": "Indianapolis Motor Speedway",
+  "es": "Indianapolis Motor Speedway"
+ },
+ "インディアナポリス（ロードコース）": {
+  "en": "Indianapolis (road course)",
+  "it": "Indianapolis (circuito stradale)",
+  "es": "Indianápolis (circuito mixto)"
+ },
+ "インドネシアGP": {
+  "en": "Indonesian GP",
+  "it": "GP d'Indonesia",
+  "es": "GP de Indonesia"
+ },
+ "ウェザーテック・レースウェイ・ラグナ・セカ": {
+  "en": "WeatherTech Raceway Laguna Seca",
+  "it": "WeatherTech Raceway Laguna Seca",
+  "es": "WeatherTech Raceway Laguna Seca"
+ },
+ "エストリルラウンド": {
+  "en": "Estoril Round",
+  "it": "Round di Estoril",
+  "es": "Ronda de Estoril"
+ },
+ "エストリル・サーキット": {
+  "en": "Circuito Estoril",
+  "it": "Circuito di Estoril",
+  "es": "Circuito de Estoril"
+ },
+ "エミリア・ロマーニャラウンド": {
+  "en": "Emilia-Romagna Round",
+  "it": "Round dell'Emilia-Romagna",
+  "es": "Ronda de Emilia-Romaña"
+ },
+ "エルマノス・ロドリゲス": {
+  "en": "Autódromo Hermanos Rodríguez",
+  "it": "Autódromo Hermanos Rodríguez",
+  "es": "Autódromo Hermanos Rodríguez"
+ },
+ "オスカル・イ・フアン・ガルベス（ブエノスアイレス）": {
+  "en": "Autódromo Oscar y Juan Gálvez (Buenos Aires)",
+  "it": "Autódromo Oscar y Juan Gálvez (Buenos Aires)",
+  "es": "Autódromo Oscar y Juan Gálvez (Buenos Aires)"
+ },
+ "オランダGP": {
+  "en": "Dutch GP",
+  "it": "GP d'Olanda",
+  "es": "GP de los Países Bajos"
+ },
+ "オランダラウンド": {
+  "en": "Dutch Round",
+  "it": "Round d'Olanda",
+  "es": "Ronda de los Países Bajos"
+ },
+ "オースティンE-Prix": {
+  "en": "Austin E-Prix",
+  "it": "E-Prix di Austin",
+  "es": "E-Prix de Austin"
+ },
+ "オーストラリアGP": {
+  "en": "Australian GP",
+  "it": "GP d'Australia",
+  "es": "GP de Australia"
+ },
+ "オーストラリアラウンド": {
+  "en": "Australian Round",
+  "it": "Round d'Australia",
+  "es": "Ronda de Australia"
+ },
+ "オーストリアGP": {
+  "en": "Austrian GP",
+  "it": "GP d'Austria",
+  "es": "GP de Austria"
+ },
+ "カタルーニャGP": {
+  "en": "Catalan GP",
+  "it": "GP di Catalogna",
+  "es": "GP de Cataluña"
+ },
+ "カタロニア・サーキット": {
+  "en": "Circuit de Barcelona-Catalunya",
+  "it": "Circuito di Barcellona-Catalogna",
+  "es": "Circuito de Barcelona-Cataluña"
+ },
+ "カタール1812km": {
+  "en": "Qatar 1812km",
+  "it": "1812 km del Qatar",
+  "es": "1812 km de Catar"
+ },
+ "カタールGP": {
+  "en": "Qatar GP",
+  "it": "GP del Qatar",
+  "es": "GP de Catar"
+ },
+ "カナダGP": {
+  "en": "Canadian GP",
+  "it": "GP del Canada",
+  "es": "GP de Canadá"
+ },
+ "クレモナ・サーキット": {
+  "en": "Cremona Circuit",
+  "it": "Cremona Circuit",
+  "es": "Circuito de Cremona"
+ },
+ "ゲートウェイ": {
+  "en": "Gateway",
+  "it": "Gateway",
+  "es": "Gateway"
+ },
+ "サウジアラビアGP": {
+  "en": "Saudi Arabian GP",
+  "it": "GP dell'Arabia Saudita",
+  "es": "GP de Arabia Saudí"
+ },
+ "サルト・サーキット": {
+  "en": "Circuit de la Sarthe",
+  "it": "Circuito de la Sarthe",
+  "es": "Circuito de La Sarthe"
+ },
+ "サンパウロ6時間": {
+  "en": "6 Hours of São Paulo",
+  "it": "6 Ore di San Paolo",
+  "es": "6 Horas de São Paulo"
+ },
+ "サンパウロE-Prix": {
+  "en": "São Paulo E-Prix",
+  "it": "E-Prix di San Paolo",
+  "es": "E-Prix de São Paulo"
+ },
+ "サンパウロGP": {
+  "en": "São Paulo GP",
+  "it": "GP di San Paolo",
+  "es": "GP de São Paulo"
+ },
+ "サンマリノGP": {
+  "en": "San Marino GP",
+  "it": "GP di San Marino",
+  "es": "GP de San Marino"
+ },
+ "サーキット・オブ・ジ・アメリカズ": {
+  "en": "Circuit of the Americas",
+  "it": "Circuito delle Americhe",
+  "es": "Circuito de las Américas"
+ },
+ "ザクセンリンク": {
+  "en": "Sachsenring",
+  "it": "Sachsenring",
+  "es": "Sachsenring"
+ },
+ "ザントフォールト": {
+  "en": "Zandvoort",
+  "it": "Zandvoort",
+  "es": "Zandvoort"
+ },
+ "ザントフォールトE-Prix": {
+  "en": "Zandvoort E-Prix",
+  "it": "E-Prix di Zandvoort",
+  "es": "E-Prix de Zandvoort"
+ },
+ "シルバーストン": {
+  "en": "Silverstone",
+  "it": "Silverstone",
+  "es": "Silverstone"
+ },
+ "シルバーストン6時間": {
+  "en": "6 Hours of Silverstone",
+  "it": "6 Ore di Silverstone",
+  "es": "6 Horas de Silverstone"
+ },
+ "シンガポールGP": {
+  "en": "Singapore GP",
+  "it": "GP di Singapore",
+  "es": "GP de Singapur"
+ },
+ "ジッダE-Prix": {
+  "en": "Jeddah E-Prix",
+  "it": "E-Prix di Gedda",
+  "es": "E-Prix de Yeda"
+ },
+ "ジッダ・コーニッシュ・サーキット": {
+  "en": "Jeddah Corniche Circuit",
+  "it": "Circuito della Corniche di Gedda",
+  "es": "Circuito de la Corniche de Yeda"
+ },
+ "ジル・ヴィルヌーヴ・サーキット": {
+  "en": "Circuit Gilles-Villeneuve",
+  "it": "Circuito Gilles-Villeneuve",
+  "es": "Circuito Gilles-Villeneuve"
+ },
+ "スパ・フランコルシャン": {
+  "en": "Spa-Francorchamps",
+  "it": "Spa-Francorchamps",
+  "es": "Spa-Francorchamps"
+ },
+ "スパ・フランコルシャン6時間": {
+  "en": "6 Hours of Spa-Francorchamps",
+  "it": "6 Ore di Spa-Francorchamps",
+  "es": "6 Horas de Spa-Francorchamps"
+ },
+ "スプリント": {
+  "en": "Sprint",
+  "it": "Sprint",
+  "es": "Sprint"
+ },
+ "スプリント予選": {
+  "en": "Sprint Qualifying",
+  "it": "Qualifiche Sprint",
+  "es": "Clasificación Sprint"
+ },
+ "スペインGP": {
+  "en": "Spanish GP",
+  "it": "GP di Spagna",
+  "es": "GP de España"
+ },
+ "スーパーポール": {
+  "en": "Superpole",
+  "it": "Superpole",
+  "es": "Superpole"
+ },
+ "スーパーポールレース": {
+  "en": "Superpole Race",
+  "it": "Superpole Race",
+  "es": "Carrera Superpole"
+ },
+ "セパン": {
+  "en": "Sepang",
+  "it": "Sepang",
+  "es": "Sepang"
+ },
+ "セパン・インターナショナル・サーキット": {
+  "en": "Sepang International Circuit",
+  "it": "Circuito Internazionale di Sepang",
+  "es": "Circuito Internacional de Sepang"
+ },
+ "セントピーターズバーグGP": {
+  "en": "Grand Prix of St. Petersburg",
+  "it": "GP di St. Petersburg",
+  "es": "GP de San Petersburgo"
+ },
+ "セントピーターズバーグ市街地": {
+  "en": "Streets of St. Petersburg",
+  "it": "Circuito cittadino di St. Petersburg",
+  "es": "Circuito urbano de San Petersburgo"
+ },
+ "タイGP": {
+  "en": "Thai GP",
+  "it": "GP di Thailandia",
+  "es": "GP de Tailandia"
+ },
+ "ダカール・ラリー": {
+  "en": "Dakar Rally",
+  "it": "Rally Dakar",
+  "es": "Rally Dakar"
+ },
+ "チェコGP": {
+  "en": "Czech GP",
+  "it": "GP della Repubblica Ceca",
+  "es": "GP de la República Checa"
+ },
+ "チェコラウンド": {
+  "en": "Czech Round",
+  "it": "Round della Repubblica Ceca",
+  "es": "Ronda de Chequia"
+ },
+ "チャン・インターナショナル・サーキット": {
+  "en": "Chang International Circuit",
+  "it": "Circuito Internazionale Chang",
+  "es": "Circuito Internacional Chang"
+ },
+ "テンペルホーフ空港": {
+  "en": "Tempelhof Airport",
+  "it": "Aeroporto di Tempelhof",
+  "es": "Aeropuerto de Tempelhof"
+ },
+ "デトロイトGP": {
+  "en": "Detroit Grand Prix",
+  "it": "GP di Detroit",
+  "es": "GP de Detroit"
+ },
+ "デトロイト市街地": {
+  "en": "Streets of Detroit",
+  "it": "Circuito cittadino di Detroit",
+  "es": "Circuito urbano de Detroit"
+ },
+ "トルコGP": {
+  "en": "Turkish GP",
+  "it": "GP di Turchia",
+  "es": "GP de Turquía"
+ },
+ "ドイツGP": {
+  "en": "German GP",
+  "it": "GP di Germania",
+  "es": "GP de Alemania"
+ },
+ "ドニントン・パーク": {
+  "en": "Donington Park",
+  "it": "Donington Park",
+  "es": "Donington Park"
+ },
+ "ナッシュビル": {
+  "en": "Nashville",
+  "it": "Nashville",
+  "es": "Nashville"
+ },
+ "ナッシュビル・スーパースピードウェイ（オーバル）": {
+  "en": "Nashville Superspeedway (oval)",
+  "it": "Nashville Superspeedway (ovale)",
+  "es": "Nashville Superspeedway (óvalo)"
+ },
+ "ハラマ": {
+  "en": "Jarama",
+  "it": "Jarama",
+  "es": "Jarama"
+ },
+ "ハンガリーGP": {
+  "en": "Hungarian GP",
+  "it": "GP d'Ungheria",
+  "es": "GP de Hungría"
+ },
+ "ハンガロリンク": {
+  "en": "Hungaroring",
+  "it": "Hungaroring",
+  "es": "Hungaroring"
+ },
+ "バクー市街地コース": {
+  "en": "Baku City Circuit",
+  "it": "Circuito cittadino di Baku",
+  "es": "Circuito urbano de Bakú"
+ },
+ "バラトン・パーク": {
+  "en": "Balaton Park",
+  "it": "Balaton Park",
+  "es": "Balaton Park"
+ },
+ "バルセロナ6時間": {
+  "en": "6 Hours of Barcelona",
+  "it": "6 Ore di Barcellona",
+  "es": "6 Horas de Barcelona"
+ },
+ "バルセロナGP": {
+  "en": "Barcelona GP",
+  "it": "GP di Barcellona",
+  "es": "GP de Barcelona"
+ },
+ "バルセロナ・カタルーニャGP": {
+  "en": "Barcelona-Catalunya GP",
+  "it": "GP di Barcellona-Catalogna",
+  "es": "GP de Barcelona-Cataluña"
+ },
+ "バレンシアGP": {
+  "en": "Valencia GP",
+  "it": "GP di Valencia",
+  "es": "GP de la Comunitat Valenciana"
+ },
+ "バレンシアラウンド": {
+  "en": "Valencia Round",
+  "it": "Round di Valencia",
+  "es": "Ronda de Valencia"
+ },
+ "バーバー・モータースポーツ・パーク": {
+  "en": "Barber Motorsports Park",
+  "it": "Barber Motorsports Park",
+  "es": "Barber Motorsports Park"
+ },
+ "バーレーン8時間": {
+  "en": "8 Hours of Bahrain",
+  "it": "8 Ore del Bahrein",
+  "es": "8 Horas de Baréin"
+ },
+ "バーレーンGP": {
+  "en": "Bahrain GP",
+  "it": "GP del Bahrein",
+  "es": "GP de Baréin"
+ },
+ "バーレーンGP（マレーシア開催）": {
+  "en": "Bahrain GP (held in Malaysia)",
+  "it": "GP del Bahrein (in Malesia)",
+  "es": "GP de Baréin (en Malasia)"
+ },
+ "バーレーン・インターナショナル・サーキット": {
+  "en": "Bahrain International Circuit",
+  "it": "Circuito Internazionale del Bahrein",
+  "es": "Circuito Internacional de Baréin"
+ },
+ "フィリップアイランド": {
+  "en": "Phillip Island",
+  "it": "Phillip Island",
+  "es": "Phillip Island"
+ },
+ "フェニックス": {
+  "en": "Phoenix",
+  "it": "Phoenix",
+  "es": "Phoenix"
+ },
+ "フェニックス・レースウェイ（オーバル）": {
+  "en": "Phoenix Raceway (oval)",
+  "it": "Phoenix Raceway (ovale)",
+  "es": "Phoenix Raceway (óvalo)"
+ },
+ "フランスGP": {
+  "en": "French GP",
+  "it": "GP di Francia",
+  "es": "GP de Francia"
+ },
+ "フランスラウンド": {
+  "en": "French Round",
+  "it": "Round di Francia",
+  "es": "Ronda de Francia"
+ },
+ "フリー走行": {
+  "en": "Practice",
+  "it": "Prove libere",
+  "es": "Libres"
+ },
+ "フリー走行1": {
+  "en": "Practice 1",
+  "it": "Prove Libere 1",
+  "es": "Libres 1"
+ },
+ "フリー走行2": {
+  "en": "Practice 2",
+  "it": "Prove Libere 2",
+  "es": "Libres 2"
+ },
+ "フリー走行3": {
+  "en": "Practice 3",
+  "it": "Prove Libere 3",
+  "es": "Libres 3"
+ },
+ "ブラジルGP": {
+  "en": "Brazilian GP",
+  "it": "GP del Brasile",
+  "es": "GP de Brasil"
+ },
+ "ブランズハッチ": {
+  "en": "Brands Hatch",
+  "it": "Brands Hatch",
+  "es": "Brands Hatch"
+ },
+ "ブルノ": {
+  "en": "Brno",
+  "it": "Brno",
+  "es": "Brno"
+ },
+ "プラクティス": {
+  "en": "Practice",
+  "it": "Practice",
+  "es": "Práctica"
+ },
+ "プラクティス1": {
+  "en": "Practice 1",
+  "it": "Prove 1",
+  "es": "Práctica 1"
+ },
+ "ヘレス": {
+  "en": "Jerez",
+  "it": "Jerez",
+  "es": "Jerez"
+ },
+ "ベルギーGP": {
+  "en": "Belgian GP",
+  "it": "GP del Belgio",
+  "es": "GP de Bélgica"
+ },
+ "ベルリンE-Prix": {
+  "en": "Berlin E-Prix",
+  "it": "E-Prix di Berlino",
+  "es": "E-Prix de Berlín"
+ },
+ "ポルトガルGP": {
+  "en": "Portuguese GP",
+  "it": "GP del Portogallo",
+  "es": "GP de Portugal"
+ },
+ "ポルトガルラウンド": {
+  "en": "Portuguese Round",
+  "it": "Round del Portogallo",
+  "es": "Ronda de Portugal"
+ },
+ "ポートランドGP": {
+  "en": "Grand Prix of Portland",
+  "it": "GP di Portland",
+  "es": "GP de Portland"
+ },
+ "ポートランド・インターナショナル・レースウェイ": {
+  "en": "Portland International Raceway",
+  "it": "Portland International Raceway",
+  "es": "Portland International Raceway"
+ },
+ "マイアミE-Prix": {
+  "en": "Miami E-Prix",
+  "it": "E-Prix di Miami",
+  "es": "E-Prix de Miami"
+ },
+ "マイアミGP": {
+  "en": "Miami GP",
+  "it": "GP di Miami",
+  "es": "GP de Miami"
+ },
+ "マイアミ・インターナショナル・オートドローム": {
+  "en": "Miami International Autodrome",
+  "it": "Autodromo Internazionale di Miami",
+  "es": "Autódromo Internacional de Miami"
+ },
+ "マドリング（マドリード）": {
+  "en": "Madring (Madrid)",
+  "it": "Madring (Madrid)",
+  "es": "Madring (Madrid)"
+ },
+ "マドリードE-Prix": {
+  "en": "Madrid E-Prix",
+  "it": "E-Prix di Madrid",
+  "es": "E-Prix de Madrid"
+ },
+ "マニクール": {
+  "en": "Magny-Cours",
+  "it": "Magny-Cours",
+  "es": "Magny-Cours"
+ },
+ "マリーナ・ベイ市街地コース": {
+  "en": "Marina Bay Street Circuit",
+  "it": "Circuito cittadino di Marina Bay",
+  "es": "Circuito urbano de Marina Bay"
+ },
+ "マレーシアGP": {
+  "en": "Malaysian GP",
+  "it": "GP della Malesia",
+  "es": "GP de Malasia"
+ },
+ "マンダリカ": {
+  "en": "Mandalika",
+  "it": "Mandalika",
+  "es": "Mandalika"
+ },
+ "マーカム市街地": {
+  "en": "Streets of Markham",
+  "it": "Circuito cittadino di Markham",
+  "es": "Circuito urbano de Markham"
+ },
+ "マーカム（トロント）": {
+  "en": "Markham (Toronto)",
+  "it": "Markham (Toronto)",
+  "es": "Markham (Toronto)"
+ },
+ "ミサノ": {
+  "en": "Misano",
+  "it": "Misano World Circuit",
+  "es": "Circuito de Misano"
+ },
+ "ミッドオハイオ": {
+  "en": "Mid-Ohio",
+  "it": "Mid-Ohio",
+  "es": "Mid-Ohio"
+ },
+ "ミルウォーキー・マイル（オーバル）": {
+  "en": "Milwaukee Mile (oval)",
+  "it": "Milwaukee Mile (ovale)",
+  "es": "Milwaukee Mile (óvalo)"
+ },
+ "ミルウォーキー（レース1）": {
+  "en": "Milwaukee (Race 1)",
+  "it": "Milwaukee (Gara 1)",
+  "es": "Milwaukee (Carrera 1)"
+ },
+ "ミルウォーキー（レース2）": {
+  "en": "Milwaukee (Race 2)",
+  "it": "Milwaukee (Gara 2)",
+  "es": "Milwaukee (Carrera 2)"
+ },
+ "ムジェロ": {
+  "en": "Mugello",
+  "it": "Autodromo del Mugello",
+  "es": "Circuito de Mugello"
+ },
+ "メキシコシティE-Prix": {
+  "en": "Mexico City E-Prix",
+  "it": "E-Prix di Città del Messico",
+  "es": "E-Prix de Ciudad de México"
+ },
+ "メキシコシティGP": {
+  "en": "Mexico City GP",
+  "it": "GP di Città del Messico",
+  "es": "GP de Ciudad de México"
+ },
+ "モナコE-Prix": {
+  "en": "Monaco E-Prix",
+  "it": "E-Prix di Monaco",
+  "es": "E-Prix de Mónaco"
+ },
+ "モナコGP": {
+  "en": "Monaco GP",
+  "it": "GP di Monaco",
+  "es": "GP de Mónaco"
+ },
+ "モナコ市街地コース": {
+  "en": "Circuit de Monaco",
+  "it": "Circuito di Monaco",
+  "es": "Circuito de Mónaco"
+ },
+ "モビリティリゾートもてぎ": {
+  "en": "Mobility Resort Motegi",
+  "it": "Mobility Resort Motegi",
+  "es": "Mobility Resort Motegi"
+ },
+ "モンツァ": {
+  "en": "Monza",
+  "it": "Monza",
+  "es": "Monza"
+ },
+ "モンツァ6時間": {
+  "en": "6 Hours of Monza",
+  "it": "6 Ore di Monza",
+  "es": "6 Horas de Monza"
+ },
+ "モーターランド・アラゴン": {
+  "en": "MotorLand Aragón",
+  "it": "MotorLand Aragón",
+  "es": "MotorLand Aragón"
+ },
+ "ヤス・マリーナ・サーキット": {
+  "en": "Yas Marina Circuit",
+  "it": "Circuito di Yas Marina",
+  "es": "Circuito de Yas Marina"
+ },
+ "ラグナ・セカ": {
+  "en": "Laguna Seca",
+  "it": "Laguna Seca",
+  "es": "Laguna Seca"
+ },
+ "ラスベガスGP": {
+  "en": "Las Vegas GP",
+  "it": "GP di Las Vegas",
+  "es": "GP de Las Vegas"
+ },
+ "ラスベガス・ストリップ・サーキット": {
+  "en": "Las Vegas Strip Circuit",
+  "it": "Circuito della Strip di Las Vegas",
+  "es": "Circuito del Strip de Las Vegas"
+ },
+ "リカルド・トルモ": {
+  "en": "Circuit Ricardo Tormo",
+  "it": "Circuito Ricardo Tormo",
+  "es": "Circuito Ricardo Tormo"
+ },
+ "ルサイル・インターナショナル・サーキット": {
+  "en": "Lusail International Circuit",
+  "it": "Circuito Internazionale di Lusail",
+  "es": "Circuito Internacional de Lusail"
+ },
+ "ル・マン24時間": {
+  "en": "24 Hours of Le Mans",
+  "it": "24 Ore di Le Mans",
+  "es": "24 Horas de Le Mans"
+ },
+ "ル・マン（ブガッティ・サーキット）": {
+  "en": "Le Mans (Bugatti Circuit)",
+  "it": "Le Mans (Circuito Bugatti)",
+  "es": "Le Mans (Circuito Bugatti)"
+ },
+ "レッドブル・リンク": {
+  "en": "Red Bull Ring",
+  "it": "Red Bull Ring",
+  "es": "Red Bull Ring"
+ },
+ "ロングビーチGP": {
+  "en": "Grand Prix of Long Beach",
+  "it": "GP di Long Beach",
+  "es": "GP de Long Beach"
+ },
+ "ロングビーチ市街地": {
+  "en": "Streets of Long Beach",
+  "it": "Circuito cittadino di Long Beach",
+  "es": "Circuito urbano de Long Beach"
+ },
+ "ロンドンE-Prix": {
+  "en": "London E-Prix",
+  "it": "E-Prix di Londra",
+  "es": "E-Prix de Londres"
+ },
+ "ロード・アメリカ": {
+  "en": "Road America",
+  "it": "Road America",
+  "es": "Road America"
+ },
+ "ローンスター・ル・マン": {
+  "en": "Lone Star Le Mans",
+  "it": "Lone Star Le Mans",
+  "es": "Lone Star Le Mans"
+ },
+ "三亜E-Prix": {
+  "en": "Sanya E-Prix",
+  "it": "E-Prix di Sanya",
+  "es": "E-Prix de Sanya"
+ },
+ "上海E-Prix": {
+  "en": "Shanghai E-Prix",
+  "it": "E-Prix di Shanghai",
+  "es": "E-Prix de Shanghái"
+ },
+ "上海インターナショナル・サーキット": {
+  "en": "Shanghai International Circuit",
+  "it": "Circuito Internazionale di Shanghai",
+  "es": "Circuito Internacional de Shanghái"
+ },
+ "中国GP": {
+  "en": "Chinese GP",
+  "it": "GP di Cina",
+  "es": "GP de China"
+ },
+ "中国ラウンド": {
+  "en": "Chinese Round",
+  "it": "Round di Cina",
+  "es": "Ronda de China"
+ },
+ "予選": {
+  "en": "Qualifying",
+  "it": "Qualifiche",
+  "es": "Clasificación"
+ },
+ "予選・ハイパーポール": {
+  "en": "Qualifying & Hyperpole",
+  "it": "Qualifiche e Hyperpole",
+  "es": "Clasificación e Hyperpole"
+ },
+ "富士6時間": {
+  "en": "6 Hours of Fuji",
+  "it": "6 Ore del Fuji",
+  "es": "6 Horas de Fuji"
+ },
+ "富士スピードウェイ": {
+  "en": "Fuji Speedway",
+  "it": "Fuji Speedway",
+  "es": "Fuji Speedway"
+ },
+ "日本GP": {
+  "en": "Japanese GP",
+  "it": "GP del Giappone",
+  "es": "GP de Japón"
+ },
+ "東京E-Prix": {
+  "en": "Tokyo E-Prix",
+  "it": "E-Prix di Tokyo",
+  "es": "E-Prix de Tokio"
+ },
+ "東京ストリート・サーキット": {
+  "en": "Tokyo Street Circuit",
+  "it": "Circuito cittadino di Tokyo",
+  "es": "Circuito urbano de Tokio"
+ },
+ "決勝": {
+  "en": "Race",
+  "it": "Gara",
+  "es": "Carrera"
+ },
+ "決勝スタート": {
+  "en": "Race start",
+  "it": "Partenza gara",
+  "es": "Salida de la carrera"
+ },
+ "決勝レース1": {
+  "en": "Race 1",
+  "it": "Gara 1",
+  "es": "Carrera 1"
+ },
+ "決勝レース2": {
+  "en": "Race 2",
+  "it": "Gara 2",
+  "es": "Carrera 2"
+ },
+ "決勝（1戦目）": {
+  "en": "Race 1",
+  "it": "Gara 1",
+  "es": "Carrera 1"
+ },
+ "決勝（2戦目）": {
+  "en": "Race 2",
+  "it": "Gara 2",
+  "es": "Carrera 2"
+ },
+ "決勝（放送開始）": {
+  "en": "Race (broadcast start)",
+  "it": "Gara (inizio diretta)",
+  "es": "Carrera (inicio de la emisión)"
+ },
+ "海棠湾サーキット": {
+  "en": "Haitang Bay Circuit",
+  "it": "Circuito di Haitang Bay",
+  "es": "Circuito de Haitang Bay"
+ },
+ "鈴鹿サーキット": {
+  "en": "Suzuka Circuit",
+  "it": "Circuito di Suzuka",
+  "es": "Circuito de Suzuka"
+ }
+}

@@ -40,3 +40,8 @@ https://feninaadmin.github.io/motorsport-portal-data/schedule.json
 - [bacinger/f1-circuits](https://github.com/bacinger/f1-circuits)（MIT License）
 - © OpenStreetMap contributors（[opentrackdata](https://github.com/chendo/opentrackdata) 経由、ODbL）。`circuits` のうち OpenStreetMap 由来の形状は ODbL に従います
 - 一部は公開されているコース図をもとに簡略化して描き起こしたもの
+
+## カレンダー（.ics）
+`calendar/{シリーズ}-{言語}.ics` は `tools/make_ics.py` が schedule.json から作る購読用カレンダー。
+schedule.json を push すると GitHub Actions（.github/workflows/calendar.yml）が自動で作り直す。
+手元で作るときは `python3 tools/make_ics.py`。アプリにない名前の翻訳は schedule.json の i18n に足す。
