@@ -11337,5 +11337,19 @@
   "ポルトガル〜モロッコ": {
    "tz": "Africa/Casablanca"
   }
- }
+ },
+ "tributes": [
+  {
+   "id": "gracias-marc-2026",
+   "series": "MotoGP",
+   "start": "2026-11-29",
+   "end": "2026-12-06",
+   "phrases": [
+    "Thank you, Marc",
+    "Grazie, Marc",
+    "ありがとう、マルク"
+   ],
+   "finale": "Gracias, Marc"
+  }
+ ]
 }
