@@ -1348,6 +1348,16 @@
    "en": "Only Cup Series races are shown. Start times have not been announced, so only dates are shown.",
    "it": "Vengono mostrate solo le gare della Cup Series. Gli orari di partenza non sono ancora stati annunciati, quindi sono indicate solo le date.",
    "es": "Solo se muestran las carreras de la Cup Series. Las horas de salida aún no se han anunciado, por lo que solo se muestran las fechas."
+  },
+  "全22戦（シーズン終了）": {
+   "en": "22 rounds (season finished)",
+   "it": "22 round (stagione conclusa)",
+   "es": "22 rondas (temporada finalizada)"
+  },
+  "Gracias, Marc. マルク・マルケス最後のレース": {
+   "en": "Gracias, Marc. Marc Márquez's final race",
+   "it": "Gracias, Marc. L'ultima gara di Marc Márquez",
+   "es": "Gracias, Marc. La última carrera de Marc Márquez"
   }
  },
  "seasons": [
@@ -3992,7 +4002,7 @@
   {
    "series": "MotoGP",
    "seasonLabel": "2026シーズン",
-   "summary": "全22戦",
+   "summary": "全22戦（シーズン終了）",
    "rounds": [
     {
      "label": "Rd.1",
@@ -6018,7 +6028,8 @@
        "name": "決勝",
        "start": "2026-11-29T13:00Z"
       }
-     ]
+     ],
+     "note": "Gracias, Marc. マルク・マルケス最後のレース"
     }
    ]
   },
