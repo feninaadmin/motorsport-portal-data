@@ -1358,13 +1358,18 @@
    "en": "Gracias, Marc. Marc Márquez's final race",
    "it": "Gracias, Marc. L'ultima gara di Marc Márquez",
    "es": "Gracias, Marc. La última carrera de Marc Márquez"
+  },
+  "全23戦（中止2戦・シーズン終了）": {
+   "en": "23 races (2 cancelled, season finished)",
+   "it": "23 gare (2 annullate, stagione conclusa)",
+   "es": "23 carreras (2 canceladas, temporada finalizada)"
   }
  },
  "seasons": [
   {
    "series": "F1",
    "seasonLabel": "2026シーズン",
-   "summary": "全23戦（中止2戦）",
+   "summary": "全23戦（中止2戦・シーズン終了）",
    "rounds": [
     {
      "label": "Rd.1",
