@@ -119,6 +119,7 @@ def main():
         return i18n.get(text, {}).get(lang) or names.get(text, {}).get(lang) or text
 
     stamp = (d.get('updated') or '2026-01-01').replace('-', '') + 'T000000Z'
+    sequence = int((d.get('updated') or '2026-01-01').replace('-', ''))
     os.makedirs(OUT, exist_ok=True)
 
     for key, (series, cls, title) in CALENDARS.items():
@@ -149,7 +150,10 @@ def main():
                         if est:
                             desc += EST_NOTE[lang] + '\n'
                         desc += NOTE[lang]
-                        ev = ['BEGIN:VEVENT', f'UID:{uid}', f'DTSTAMP:{stamp}']
+                        # LAST-MODIFIED と SEQUENCE は日程データの更新日から作る（更新のたびに増える）。
+                        # Outlook などが「予定が変わった」と判断しやすくするため
+                        ev = ['BEGIN:VEVENT', f'UID:{uid}', f'DTSTAMP:{stamp}',
+                              f'LAST-MODIFIED:{stamp}', f'SEQUENCE:{sequence}']
                         start = parse(se['start'])
                         if timed:
                             end = start + datetime.timedelta(minutes=duration(series, se['name'], cls))
