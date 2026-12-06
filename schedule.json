@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "links": {
   "privacyPolicy": "https://studio.fenina.net/motorsport-privacy",
   "contact": "https://studio.fenina.net/motorsport-support",
@@ -8297,7 +8297,7 @@
      "sessions": [
       {
        "name": "決勝",
-       "start": "2027-04-17",
+       "start": "2027-04-03",
        "time": false
       }
      ]
@@ -8311,37 +8311,37 @@
      "sessions": [
       {
        "name": "フリー走行1",
-       "start": "2026-12-17T17:00Z",
+       "start": "2027-04-15T17:00Z",
        "est": true
       },
       {
        "name": "フリー走行2",
-       "start": "2026-12-18T10:30Z",
+       "start": "2027-04-16T10:30Z",
        "est": true
       },
       {
        "name": "予選",
-       "start": "2026-12-18T12:40Z",
+       "start": "2027-04-16T12:40Z",
        "est": true
       },
       {
        "name": "決勝（1戦目）",
-       "start": "2026-12-18T17:00Z",
+       "start": "2027-04-16T17:00Z",
        "est": true
       },
       {
        "name": "フリー走行3",
-       "start": "2026-12-19T10:30Z",
+       "start": "2027-04-17T10:30Z",
        "est": true
       },
       {
        "name": "予選",
-       "start": "2026-12-19T12:40Z",
+       "start": "2027-04-17T12:40Z",
        "est": true
       },
       {
        "name": "決勝（2戦目）",
-       "start": "2026-12-19T17:00Z",
+       "start": "2027-04-17T17:00Z",
        "est": true
       }
      ],
@@ -8356,12 +8356,12 @@
      "sessions": [
       {
        "name": "決勝（1戦目）",
-       "start": "2027-05-15",
+       "start": "2027-05-01",
        "time": false
       },
       {
        "name": "決勝（2戦目）",
-       "start": "2027-05-16",
+       "start": "2027-05-02",
        "time": false
       }
      ]
