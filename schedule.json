@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "links": {
   "privacyPolicy": "https://studio.fenina.net/motorsport-privacy",
   "contact": "https://studio.fenina.net/motorsport-support",
@@ -6028,8 +6028,7 @@
        "name": "決勝",
        "start": "2026-11-29T13:00Z"
       }
-     ],
-     "note": "Gracias, Marc. マルク・マルケス最後のレース"
+     ]
     }
    ]
   },
