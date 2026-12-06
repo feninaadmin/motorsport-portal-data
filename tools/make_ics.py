@@ -171,5 +171,26 @@ def main():
                 f.write(text)
 
 
+def check_dates():
+    """セッションの日付がラウンドの開催日から外れていないか確かめる。
+    外れていたら終了コード 1 にする（GitHub Actions が失敗し、通知メールが届く）"""
+    with open(os.path.join(ROOT, 'schedule.json'), encoding='utf-8') as f:
+        d = json.load(f)
+    bad = []
+    for s in d['seasons']:
+        for r in s['rounds']:
+            first = datetime.date.fromisoformat(r['start']) - datetime.timedelta(days=2)
+            last = datetime.date.fromisoformat(r['end']) + datetime.timedelta(days=1)
+            for se in r['sessions']:
+                day = datetime.date.fromisoformat(se['start'][:10])
+                if not (first <= day <= last):
+                    bad.append(f"{s['series']} {s['seasonLabel']} {r['label']} {r['name']}: {se['name']} {se['start']}（開催日 {r['start']}〜{r['end']}）")
+    for line in bad:
+        print('日付が開催日から外れています:', line)
+    return not bad
+
+
 if __name__ == '__main__':
     main()
+    if not check_dates():
+        raise SystemExit(1)
